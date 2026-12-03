@@ -13,15 +13,16 @@
 <meta property="og:image" content="https://narynkids.vercel.app/preview-en.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Marck+Script&display=swap">
 <style>
+@font-face{font-family:"Golos Text";font-weight:400;font-display:swap;src:url(golos-400.woff2) format("woff2")}
+@font-face{font-family:"Golos Text";font-weight:600;font-display:swap;src:url(golos-400.woff2) format("woff2")}
+@font-face{font-family:"Marck Script";font-weight:400;font-display:swap;src:url(marck.woff2) format("woff2")}
 /* Colours come from the postcard: sky, snow, jacket, shirt. */
 :root{--sky:#0f6aa3;--snow:#f3fafe;--ink:#10324c;--jacket:#c93a17;--shirt:#ffcb45;--ice:#b9dcee;--script:"Marck Script",cursive}
 *{box-sizing:border-box}
 body{margin:0;background:var(--sky);color:var(--ink);font:400 1.0625rem/1.6 "Golos Text",system-ui,sans-serif}
 h1,h2,p,ol{margin:0}
+p,li{text-wrap:pretty}
 h1,h2{font-family:var(--script);font-weight:400;word-spacing:-.12em;text-wrap:balance}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--shirt);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
@@ -89,8 +90,8 @@ footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weigh
           <button class="btn" id="copy" type="button" aria-live="polite">Copy card number</button>
         </div>
         <div class="stamp">
-          <div><img src="kicb-qr.jpg" width="208" height="208" alt="KICB payment QR code"></div>
-          <a href="kicb-qr.jpg" download="kicb-qr.jpg">Save QR for bank app</a>
+          <div><img src="kicb-qr.png" width="208" height="208" alt="KICB payment QR code"></div>
+          <a href="kicb-qr.png" download="kicb-qr.png">Save QR for bank app</a>
         </div>
       </section>
     </div>
@@ -100,16 +101,16 @@ footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weigh
     <div class="wrap">
       <div class="cols">
         <section>
-          <h2>Where your money goes</h2>
+          <h2>Where Your money goes</h2>
           <ol>
             <li><strong>A gift for every kid, around 1,000 som each.</strong> Sketchbook, pencils, socks, puzzle, fairy tales, beads, hair clips for the girls, sweets and something handmade.</li>
-            <li><strong>Everything else goes to the kids and their families as money.</strong> The celebration ends in 2 hours but the winter in Naryn does not. Families know best what they need, so we will reach out to each one and give it to them directly, in cash or through their own QR.</li>
+            <li><strong>Everything else goes to the kids and their families as money.</strong> The celebration ends in 2 hours but the winter in Naryn does not. Each family knows best what it needs, so we will give the money to them directly, in cash or through their own QR.</li>
           </ol>
         </section>
         <section>
           <h2>What we are planning</h2>
-          <p>A 2 hour New Year celebration on the University of Central Asia (UCA) campus in Naryn, with music, performances, games and art. We have already sent the time and budget to UCA and it is in the final stage of confirmation. We will share the exact day once we have it.</p>
-          <p>We already have <strong>40,000 KGS</strong> from AGENTS.inc and a person who wanted to stay anonymous. Thank you from all of us!</p>
+          <p>A 2 hour New Year celebration on the University of Central Asia (UCA) campus in Naryn: music, performances, games and art. UCA is in the final stage of confirming it. We will share the exact day once we have it.</p>
+          <p>We already have <strong>40,000 KGS</strong> from AGENTS.inc and a person who wanted to stay anonymous. Thank You from all of us!</p>
         </section>
         <section>
           <h2>You will see where every som went</h2>
@@ -117,7 +118,7 @@ footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weigh
         </section>
         <section>
           <h2>Other ways to help</h2>
-          <p>Make a gift with your own hands: we are arranging a day and the materials on campus. Cash is also ok. For both, just text us on WhatsApp.</p>
+          <p>Make a gift with Your own hands: we are arranging a day and the materials on campus. Cash is also ok. For both, text us on <a href="https://wa.me/992928481064">WhatsApp</a>.</p>
         </section>
       </div>
       <footer>
@@ -125,8 +126,8 @@ footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weigh
           <p>Questions, suggestions or anything else:</p>
           <div class="links"><a href="https://wa.me/992928481064">WhatsApp</a></div>
         </div>
-        <p class="sign">Happy New Year to you and your family!<br>Arueee and ManuTalks</p>
-        <p class="thanks">P.S. Aru, thank you for bringing up and raising this initiative. Without you it wouldn't be possible. Manu</p>
+        <p class="sign">Happy New Year to You and Your family!<br>Arueee and ManuTalks</p>
+        <p class="thanks">P.S. Aru, thank You for bringing up and raising this initiative. Without You it wouldn't be possible.<br>Manu</p>
       </footer>
     </div>
   </div>
