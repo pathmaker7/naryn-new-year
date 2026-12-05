@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b3b">
+<title>Жаңы жылдык сыйкыр — Нарын</title>
+<style>
+:root{--navy:#101b3b;--gold:#f5d58d;--red:#a92f46;--cream:#fffaf0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:#fff;font-family:Georgia,serif}
+main{max-width:760px;margin:auto;overflow:hidden;background:linear-gradient(180deg,#101b3b 0%,#172b50 55%,#29445f 100%);position:relative;min-height:100vh;box-shadow:0 0 60px #071329}
+.snow{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.flake{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.twinkle{animation:twinkle 2s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.4;text-shadow:0 0 16px #fff}}
+section{position:relative;z-index:2;padding:34px 22px}
+.hero{text-align:center;padding-top:38px}
+.garland{height:35px;position:relative;border-top:2px solid #d6bd83;border-radius:50%;margin:0 10px 15px}
+.bulb{position:absolute;top:-4px;width:10px;height:14px;border-radius:50%;box-shadow:0 0 13px currentColor;animation:twinkle 1s infinite alternate}
+.smallcaps{font:10px Arial,sans-serif;letter-spacing:3px}
+.gold{color:var(--gold)}
+.hero h1{font-size:clamp(42px,10vw,68px);line-height:1.05;color:#fff2d3;margin:12px 0}
+.hero p{max-width:470px;margin:0 auto;color:#d9e5f4;line-height:1.8}
+.tree{font-size:100px;line-height:1.3;filter:drop-shadow(0 0 20px #c8e3d7);margin:12px 0}
+.pill{display:inline-block;border:1px solid #ffffff55;background:#ffffff18;border-radius:30px;padding:10px 18px;font:13px Arial,sans-serif}
+.paper{background:var(--cream);color:#26344a;border-radius:19px;padding:25px;box-shadow:0 12px 40px #07132966}
+.paper h2,.paper h3{margin-top:0}
+.date{font-size:clamp(34px,8vw,48px);color:#9f3447;font-weight:bold;margin:12px 0}
+.divider{height:1px;background:#e8dfd0;margin:20px 0}
+.info{background:#f5eddf;border-radius:12px;padding:14px;margin-top:18px}
+.center{text-align:center}
+h2{font-size:30px}
+.intro{text-align:center;color:#d9e5f4;line-height:1.8;max-width:490px;margin:0 auto}
+label{display:block;font: bold 13px Arial,sans-serif;margin:14px 0 6px;color:#34445a}
+input,textarea,select{width:100%;border:1px solid #d8d2c5;border-radius:9px;background:white;color:#26344a;padding:12px;font:14px Arial,sans-serif;outline:none}
+input:focus,textarea:focus,select:focus{border-color:#b58a43;box-shadow:0 0 0 2px #b58a4322}
+textarea{resize:vertical}
+.btn{display:block;width:100%;border:0;border-radius:30px;background:var(--red);color:white;padding:14px 20px;font:bold 15px Arial,sans-serif;cursor:pointer;margin-top:18px}
+.btn.secondary{background:#344d68}
+.notice{font:12px/1.6 Arial,sans-serif;color:#777;margin-top:14px;text-align:center}
+.result{display:none;background:#e9f3e8;color:#24533b;padding:15px;border-radius:12px;margin-top:14px;font:14px/1.6 Arial,sans-serif}
+footer{text-align:center;padding-bottom:50px;color:#d9e5f4}
+@media(min-width:600px){section{padding-left:38px;padding-right:38px}}
+</style>
+</head>
+<body>
+<main>
+<div class="snow" id="snow"></div>
+<section class="hero">
+  <div class="garland">
+    <span class="bulb" style="left:7%;color:#ff6475;background:#ff6475"></span>
+    <span class="bulb" style="left:22%;color:#f7d66a;background:#f7d66a"></span>
+    <span class="bulb" style="left:38%;color:#8be2b0;background:#8be2b0"></span>
+    <span class="bulb" style="left:55%;color:#ff6475;background:#ff6475"></span>
+    <span class="bulb" style="left:72%;color:#f7d66a;background:#f7d66a"></span>
+    <span class="bulb" style="left:90%;color:#8be2b0;background:#8be2b0"></span>
+  </div>
+  <div class="smallcaps gold">✦ НАРЫНДАГЫ БАЛДАР ҮЧҮН ✦</div>
+  <div class="twinkle" style="font-size:48px;margin-top:24px">❄️</div>
+  <div class="smallcaps gold">СЕНИ ЧОҢ СЫЙКЫР КҮТҮҮДӨ!</div>
+  <h1>Кош кел,<br>Жаңы жыл!</h1>
+  <p>Кымбаттуу досум! Сени жылуулукка, күлкүгө жана кереметтерге толгон майрамга чакырабыз.</p>
+  <div class="tree">🎄</div>
+  <div class="gold twinkle" style="font-size:25px">✧ ✧ ✧</div>
+  <div class="pill" style="margin-top:20px">Сага арналган өзгөчө майрам 💌</div>
+</section>
+
+<section>
+  <div class="paper center">
+    <div style="font-size:42px;margin-bottom:10px">🎅🏻</div>
+    <div class="smallcaps" style="color:#a77b39">МАЙРАМДЫН КҮНҮ</div>
+    <div class="date">26-декабрь</div>
+    <div style="font-size:19px">Саат 13:00</div>
+    <div class="divider"></div>
+    <div style="font-size:28px">🚌 🛷</div>
+    <h3 style="font-size:21px;margin-bottom:8px">Биз сени борбордук аянтта күтөбүз!</h3>
+    <p style="font:14px/1.7 Arial,sans-serif;color:#687487">Автобус жана Аяз атанын чанасы силерди борбордук аянттан күтөт.</p>
+    <div class="info">
+      <div style="font-size:27px">✨</div>
+      <b>Майрамга кооз кийинип кел!</b>
+      <p style="font:13px/1.6 Arial,sans-serif;color:#687487;margin-bottom:0">Эң сонун кийимиңди кийип, майрамдык маанайыңды ала кел!</p>
+    </div>
+  </div>
+</section>
+
+<section class="center">
+  <div style="font-size:34px">💌</div>
+  <h2 class="gold">Аяз атага кат жаз!</h2>
+  <p class="intro">Аяз ата сени менен таанышкысы келет! Өзүң жөнүндө айтып бер жана ага каалаган катыңды жаз.</p>
+</section>
+
+<section style="padding-top:0">
+  <form class="paper" id="letterForm">
+    <h3 class="center" style="font-size:23px">🌟 Сен жөнүндө</h3>
+    <p class="center" style="font:12px Arial,sans-serif;color:#78808a">Кел, таанышалы!</p>
+    <label for="name">Атың ким?</label>
+    <input id="name" name="name" required placeholder="Атыңды жаз...">
+    <label for="age">Канча жаштасың?</label>
+    <input id="age" name="age" type="number" min="1" max="18" required placeholder="Жашың">
+    <label for="gender">Жынысың</label>
+    <select id="gender" name="gender" required>
+      <option value="">Танда...</option><option>Кыз</option><option>Бала</option><option>Жооп бергим келбейт</option>
+    </select>
+    <label for="hobby">Хоббиң кандай?</label>
+    <input id="hobby" name="hobby" placeholder="Мисалы: сүрөт тартуу, бийлөө...">
+    <label for="interests">Эмнелерге кызыгасың?</label>
+    <input id="interests" name="interests" placeholder="Мени кызыктырган нерселер...">
+    <label for="film">Сүйүктүү киноң кайсы?</label>
+    <input id="film" name="film" placeholder="Кинонун аталышы...">
+    <div class="divider" style="border-top:1px dashed #c6b99e;background:none"></div>
+    <div class="center" style="font-size:28px">🎅🏻 ✉️</div>
+    <h3 class="center" style="color:#9f3447;font-size:22px">Аяз атага катым</h3>
+    <p class="center" style="font:12px/1.6 Arial,sans-serif;color:#78808a">Бул жылы эмнени кыялдандың? Аяз атага эмнени айткың келет?</p>
+    <label for="letter">Сенин катың</label>
+    <textarea id="letter" name="letter" rows="5" required placeholder="Кымбаттуу Аяз ата..."></textarea>
+    <button class="btn" type="submit">💌 Катымды жөнөтүү</button>
+    <div id="result" class="result" role="status"></div>
+    <button class="btn secondary" id="copyBtn" type="button" style="display:none">📋 Катты көчүрүү</button>
+    <p class="notice">Катың түз эле уюштуруучуларга жетет.</p>
+  </form>
+</section>
+
+<footer>
+  <div style="font-size:48px;margin-bottom:14px">🎁</div>
+  <h2 class="gold">Кереметке даярсыңбы?</h2>
+  <p style="font:14px/1.8 Arial,sans-serif;max-width:440px;margin:0 auto">Биз сени чыдамсыздык менен күтөбүз! Бул Жаңы жылды бирге унутулгус кылабыз.</p>
+  <div class="gold" style="font-size:25px;margin-top:25px">❄️ ✨ ❄️</div>
+  <div class="smallcaps" style="margin-top:18px;color:#aabbd0">СҮЙҮҮ МЕНЕН, УЮШТУРУУЧУЛАР ❤️</div>
+</footer>
+</main>
+<script>
+const snow=document.getElementById('snow');
+for(let i=0;i<75;i++){
+  const f=document.createElement('span');f.className='flake';f.textContent=i%5===0?'❄':'•';
+  f.style.left=Math.random()*100+'%';f.style.fontSize=(7+Math.random()*13)+'px';
+  f.style.animationDuration=(7+Math.random()*13)+'s';f.style.animationDelay=(-Math.random()*18)+'s';
+  f.style.opacity=.25+Math.random()*.7;snow.appendChild(f);
+}
+let message='';
+const form=document.getElementById('letterForm'),result=document.getElementById('result'),copyBtn=document.getElementById('copyBtn'),sendBtn=form.querySelector('button[type=submit]');
+const fields=[['Аты','name'],['Жашы','age'],['Жынысы','gender'],['Хоббиси','hobby'],['Кызыгуулары','interests'],['Сүйүктүү киносу','film'],['Аяз атага каты','letter']];
+const val=id=>document.getElementById(id).value.trim();
+function show(text){result.style.display='block';result.textContent=text;result.scrollIntoView({behavior:'smooth',block:'center'});}
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  message=fields.map(([label,id])=>label+': '+(val(id)||'Көрсөтүлгөн эмес')).join('\n');
+  sendBtn.disabled=true;sendBtn.textContent='⏳ Жөнөтүлүүдө...';copyBtn.style.display='none';
+  try{
+    const {saveLetter}=await import('./save.js');
+    await saveLetter({name:val('name'),age:parseInt(val('age'),10),gender:val('gender'),hobby:val('hobby'),interests:val('interests'),film:val('film'),letter:val('letter')});
+    show('✨ Рахмат, '+val('name')+'! Катың Аяз атага жөнөтүлдү!');
+    form.querySelectorAll('input,select,textarea').forEach(el=>el.disabled=true);
+    sendBtn.textContent='✓ Жөнөтүлдү';
+  }catch(err){
+    console.error(err);
+    // ponytail: no retry queue; the copy button is the fallback when sending fails.
+    show('Кат жөнөтүлгөн жок. Интернетти текшерип, кайра басып көр же катты көчүрүп уюштуруучуларга жөнөт.');
+    copyBtn.style.display='block';sendBtn.disabled=false;sendBtn.textContent='💌 Катымды жөнөтүү';
+  }
+});
+copyBtn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(message);copyBtn.textContent='✓ Көчүрүлдү!';}
+  catch(e){alert('Катты көчүрүү мүмкүн болгон жок. Текстти кол менен белгилеп көчүрүңүз.');}
+});
+</script>
+</body>
+</html>
