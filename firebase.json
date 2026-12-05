@@ -1,3 +1,0 @@
-{
-  "firestore": { "rules": "firestore.rules", "location": "europe-west3" }
-}
