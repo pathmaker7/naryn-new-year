@@ -94,9 +94,6 @@ tfoot th,tfoot td{border-bottom:0;font-weight:600;font-size:1.1875rem}
 #who tbody th{width:74%}
 summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:var(--sky);cursor:pointer}
 .rink .part{font-size:clamp(2.6rem,5vw,3.6rem);line-height:1.05;color:var(--jacket)}
-#before{padding-top:56px;border-top:2px solid var(--ice)}
-#before .cols{margin-top:40px}
-#before .old{margin-top:28px}
 .note{font-size:.9375rem}
 @media (max-width:600px){
   .totals dl,.food{gap:14px}
