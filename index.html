@@ -16,10 +16,6 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="switch wrap" aria-label="After and before">
-  <a href="/" aria-current="page">After: what we did</a>
-  <a href="before.html">Before: what we planned</a>
-</nav>
 <main>
   <div class="hero wrap">
     <img class="front" src="postcard.jpg" width="686" height="1000" alt="Happy New Year postcard: a bear on ice skates carries a hare holding a fir branch">
@@ -43,9 +39,10 @@
 
   <div class="rink">
     <div class="wrap">
+      <h2 class="part">After: what we did</h2>
 
       <section aria-labelledby="spent">
-        <h2 id="spent">Where the money went</h2>
+        <h3 id="spent">Where the money went</h3>
         <p>We spent <strong>130,444.28 KGS</strong>: all 118,867.52 from donations, and 11,576.76 that our team added so every kid could get a full envelope.</p>
         <div class="split" aria-hidden="true"><i class="kids" style="flex:70856.14"></i><i class="fam" style="flex:59588.14"></i></div>
         <div class="legend">
@@ -66,12 +63,12 @@
           </tbody>
           <tfoot><tr><th scope="row" colspan="2">Total spent</th><td class="n">130,444.28</td></tr></tfoot>
         </table>
-        <p class="note">Petrol for the deliveries and other small running costs were paid by our team. Taken from donations for that: 0.</p>
+        <p class="note">Petrol for the deliveries and other small running costs were paid by our team. Taken from donations for that: 0. UCA covered the pizza and drinks, the buses, the hall and the sound, so they are not in these numbers.</p>
       </section>
 
       <div class="cols">
         <section>
-          <h2>What every kid got</h2>
+          <h3>What every kid got</h3>
           <ul>
             <li>A book of fairy tales, a colouring book and an album</li>
             <li>Pencils and plasticine</li>
@@ -83,7 +80,7 @@
           </ul>
         </section>
         <section>
-          <h2>What the families got</h2>
+          <h3>What the families got</h3>
           <p>More than 74 people live in these 17 families. We took food to homes in Naryn, in Alysh and in a village 40 to 45 km away.</p>
           <dl class="food">
             <div><dt>flour</dt><dd>305 kg</dd></div>
@@ -98,16 +95,27 @@
       </div>
 
       <section aria-labelledby="raised">
-        <h2 id="raised">How we raised it</h2>
-        <p>9 people sent <strong>53,575 KGS</strong> straight to the card. Another <strong>65,292.52 KGS</strong> was collected by our team and moved there. The biggest gifts were 40,000, the smallest was 20, and every one of them counted.</p>
+        <h3 id="raised">How we raised it</h3>
+        <p>We raised <strong>118,867.52 KGS</strong> from December 3 to 17. The biggest gift was 40,000, the smallest was 20, and every one of them counted.</p>
+        <table id="who">
+          <thead><tr><th scope="col">Who gave</th><th scope="col" class="n">KGS</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">AGENTS.inc<small>350 USD + 150 USD</small><i style="width:100%"></i></th><td class="n">about 43,700</td></tr>
+            <tr><th scope="row">The Rector of UCA<i style="width:91.5%"></i></th><td class="n">40,000</td></tr>
+            <tr><th scope="row">Students and others<i style="width:80.5%"></i></th><td class="n">about 35,170</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Total raised</th><td class="n">118,867.52</td></tr></tfoot>
+        </table>
+        <details>
+        <summary>See every transfer with its date</summary>
         <table id="in">
           <thead><tr><th scope="col">From</th><th scope="col">When</th><th scope="col" class="n">KGS</th></tr></thead>
           <tbody>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;3</td><td class="n">20.00</td></tr>
-            <tr><th scope="row">AGENTS.inc and a person who wanted to stay anonymous<small>collected by our team</small></th><td>Dec&nbsp;3</td><td class="n">40,000.00</td></tr>
+            <tr><th scope="row">AGENTS.inc (350 USD) and a person who wanted to stay anonymous</th><td>Dec&nbsp;3</td><td class="n">40,000.00</td></tr>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;4</td><td class="n">500.00</td></tr>
             <tr><th scope="row">Collected by our team</th><td>Dec&nbsp;4</td><td class="n">11,255.52</td></tr>
-            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;4</td><td class="n">40,000.00</td></tr>
+            <tr><th scope="row">The Rector of UCA</th><td>Dec&nbsp;4</td><td class="n">40,000.00</td></tr>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;4</td><td class="n">555.00</td></tr>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;11</td><td class="n">2,500.00</td></tr>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;11</td><td class="n">5,000.00</td></tr>
@@ -115,15 +123,16 @@
             <tr><th scope="row">Collected by our team</th><td>Dec&nbsp;15</td><td class="n">5,000.00</td></tr>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;16</td><td class="n">1,000.00</td></tr>
             <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;17</td><td class="n">3,000.00</td></tr>
-            <tr><th scope="row">Collected by our team</th><td>Dec&nbsp;17</td><td class="n">13,111.00</td></tr>
+            <tr><th scope="row">AGENTS.inc (150 USD)</th><td>Dec&nbsp;17</td><td class="n">13,111.00</td></tr>
             <tr><th scope="row">Minus our own money for petrol<small>it passed through the same card, so we do not count it as a donation</small></th><td>Dec&nbsp;20</td><td class="n">−4,074.00</td></tr>
           </tbody>
           <tfoot><tr><th scope="row" colspan="2">Total raised</th><td class="n">118,867.52</td></tr></tfoot>
         </table>
+        </details>
       </section>
 
       <section aria-labelledby="plan">
-        <h2 id="plan">What we planned and what we did</h2>
+        <h3 id="plan">What we planned and what we did</h3>
         <table id="plan-table">
           <thead><tr><th scope="col">We planned</th><th scope="col">We did</th></tr></thead>
           <tbody>
@@ -136,19 +145,40 @@
         </table>
       </section>
 
+      <section>
+        <h3>Who made it happen</h3>
+        <p><strong>Aruzhan</strong> started this. The idea, most of the work and the heart of it all are hers. She was also our Snegurochka.</p>
+        <p>Our team: <strong>Arisbek</strong> (Ded Moroz), <strong>Aynazik</strong> (host), <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil Dippel</strong>, <strong>Manu</strong> and more and more people that my Claude setup wasn't familiar with lol. Sorry for not adding You!</p>
+      </section>
+
+      <section id="before">
+        <h2 class="part">Before: what we planned</h2>
+        <p>This is what our page said before the celebration. Donations are closed now.</p>
+        <h3 class="old">25 kids in Naryn are waiting for New Year</h3>
+        <p>Some of them live with disabilities or illnesses. Some are from families where there is not enough money even for the basic things. But they are kids first of all: they want to play, laugh and open a New Year present the way every kid deserves to.</p>
       <div class="cols">
         <section>
-          <h2>Who made it happen</h2>
-          <p><strong>Aruzhan</strong> started this. The idea, most of the work and the heart of it all are hers. She was also our Snegurochka.</p>
-          <p>Our team: <strong>Manu</strong>, <strong>Arisbek</strong> (Ded Moroz), <strong>Aynazik</strong> (host), <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil Dippel</strong> and more students who helped.</p>
+          <h3>Where Your money goes</h3>
+          <ol>
+            <li><strong>A gift for every kid, around 1,000 som each.</strong> Sketchbook, pencils, socks, puzzle, fairy tales, beads, hair clips for the girls, sweets and something handmade.</li>
+            <li><strong>Everything else goes to the kids and their families as money.</strong> The celebration ends in 2 hours but the winter in Naryn does not. Each family knows best what it needs, so we will give the money to them directly, in cash or through their own QR.</li>
+          </ol>
         </section>
         <section>
-          <h2>Thank You</h2>
-          <p>To everyone who donated, every single som.</p>
-          <p>To UCA for the pizza and drinks, the buses, the hall and the sound. UCA covered these, so they are not in the numbers above.</p>
-          <p>To Kaken eje, Meerim eje, Siren eje, Kuban baike, and Kairat and his friend for helping us reach the kids and the families.</p>
+          <h3>What we are planning</h3>
+          <p>A 2 hour New Year celebration on the University of Central Asia (UCA) campus in Naryn: music, performances, games and art. UCA is in the final stage of confirming it. We will share the exact day once we have it.</p>
+          <p>We already have <strong>40,000 KGS</strong> from AGENTS.inc and a person who wanted to stay anonymous. Thank You from all of us!</p>
+        </section>
+        <section>
+          <h3>You will see where every som went</h3>
+          <p>Within a week after the celebration we will share the full report with photos, receipts and documents.</p>
+        </section>
+        <section>
+          <h3>Other ways to help</h3>
+          <p>Make a gift with Your own hands: we are arranging a day and the materials on campus. Cash is also ok. For both, text us on <a href="https://wa.me/992928481064">WhatsApp</a>.</p>
         </section>
       </div>
+      </section>
 
       <footer>
         <div>
