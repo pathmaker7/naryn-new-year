@@ -32,7 +32,7 @@ h1{font-size:clamp(2.7rem,5.4vw,4.4rem);line-height:1.02}
 
 .rink{background:var(--snow);border-radius:50% 50% 0 0/72px 72px 0 0;padding-block:84px 56px}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px 72px}
-.rink h3{margin:0;font-family:var(--script);font-weight:400;word-spacing:-.12em;font-size:2.3rem;line-height:1.1;color:var(--sky)}
+.rink h2,.rink h3{margin:0;font-family:var(--script);font-weight:400;word-spacing:-.12em;font-size:2.3rem;line-height:1.1;color:var(--sky)}
 .rink p{margin-top:12px;max-width:60ch}
 .rink ol{margin-top:12px;padding-left:1.3em}
 .rink li+li{margin-top:12px}
@@ -103,4 +103,38 @@ summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:va
   th,td{padding-right:10px}
   #out tbody th{width:auto}
   td:not(.n){white-space:normal}
+}
+
+/* Report pages */
+.top{padding-block:28px 56px;color:#fff}
+.top h1{margin-top:22px}
+.top p{max-width:62ch;margin-top:16px}
+.backlink{display:inline-block;padding:10px 0;font-weight:600}
+.scroll{overflow-x:auto}
+.rink .wrap>section:first-child{margin-top:0}
+.time th,.games th{font-weight:600}
+.time th{min-width:90px;white-space:nowrap}
+.games td{white-space:normal}
+.time td{width:100%;white-space:normal}
+.wide td{white-space:normal}
+.wide .n{padding-right:16px}
+.wide .n:last-child{padding-right:0}
+#sum{max-width:760px}
+#sum td{font-variant-numeric:tabular-nums}
+#sum tbody tr:last-child>*{border-bottom:2px solid var(--ink)}
+.reports section{display:flex;flex-direction:column;align-items:flex-start}
+.reports .btn{margin-top:18px}
+.rink .wrap>.reports{margin-top:28px}
+.soon{align-self:stretch;margin-top:16px;padding:44px 20px;max-width:none!important;border:2px dashed var(--ice);border-radius:4px;text-align:center;color:#3d5a70}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;align-self:stretch;margin-top:16px}
+.photos a,.photos img{display:block}
+.photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.reports .photos{grid-template-columns:repeat(3,1fr)}
+@media (max-width:600px){
+  .wide{min-width:760px}
+  .games,.games tbody,.games tr,.games th,.games td{display:block}
+  .games thead{display:none}
+  .games tr{padding:12px 0;border-bottom:1px solid var(--ice)}
+  .games th,.games td{padding:0;border:0}
+  .games td:last-child{color:#3d5a70}
 }
