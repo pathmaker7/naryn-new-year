@@ -5,7 +5,7 @@ here = pathlib.Path(__file__).parent
 page = (here / "index.html").read_text()
 
 def rows(chunk):
-    return [D(x.replace(",", "").replace("−", "-")) for x in re.findall(r'<td class="n">([^<]+)</td>', chunk)]
+    return [D(x.replace(",", "").replace("−", "-").replace("about ", "")) for x in re.findall(r'<td class="n">([^<]+)</td>', chunk)]
 
 def table(i):
     return re.search(rf'<table id="{i}">.*?</table>', page, re.S).group(0)
