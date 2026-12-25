@@ -3,126 +3,156 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>25 kids in Naryn are waiting for New Year</title>
-<meta name="description" content="Help us give 25 kids in Naryn a New Year celebration, a gift each and support for the winter. Donate until December 9, 2026.">
+<title>25 kids in Naryn had their New Year</title>
+<meta name="description" content="118,867.52 KGS raised. 25 kids celebrated New Year, 17 families got help. See where every som went.">
 <meta name="theme-color" content="#0f6aa3">
 <meta property="og:type" content="website">
-<meta property="og:title" content="25 kids in Naryn are waiting for New Year">
-<meta property="og:description" content="A celebration, a gift each and support for the winter. Donate until December 9, 2026.">
+<meta property="og:title" content="25 kids in Naryn had their New Year">
+<meta property="og:description" content="118,867.52 KGS raised. 25 kids celebrated, 17 families got help. See where every som went.">
 <meta property="og:url" content="https://narynkids.vercel.app/">
-<meta property="og:image" content="https://narynkids.vercel.app/preview-en.jpg">
+<meta property="og:image" content="https://narynkids.vercel.app/preview-after.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
-<style>
-@font-face{font-family:"Golos Text";font-weight:400;font-display:swap;src:url(golos-400.woff2) format("woff2")}
-@font-face{font-family:"Golos Text";font-weight:600;font-display:swap;src:url(golos-400.woff2) format("woff2")}
-@font-face{font-family:"Marck Script";font-weight:400;font-display:swap;src:url(marck.woff2) format("woff2")}
-/* Colours come from the postcard: sky, snow, jacket, shirt. */
-:root{--sky:#0f6aa3;--snow:#f3fafe;--ink:#10324c;--jacket:#c93a17;--shirt:#ffcb45;--ice:#b9dcee;--script:"Marck Script",cursive}
-*{box-sizing:border-box}
-body{margin:0;background:var(--sky);color:var(--ink);font:400 1.0625rem/1.6 "Golos Text",system-ui,sans-serif}
-h1,h2,p,ol{margin:0}
-p,li{text-wrap:pretty}
-h1,h2{font-family:var(--script);font-weight:400;word-spacing:-.12em;text-wrap:balance}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--shirt);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-
-.hero{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:40px 72px;align-items:center;padding-block:56px 64px}
-.front{width:100%;height:auto;display:block;border:10px solid #fff;border-radius:3px;transform:rotate(-3deg);box-shadow:0 18px 40px #06304d73}
-.intro{color:#fff}
-h1{font-size:clamp(2.7rem,5.4vw,4.4rem);line-height:1.02}
-.intro p{max-width:58ch;margin-top:18px}
-
-.back{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:32px;margin-top:30px;padding:28px;background:#fff;color:var(--ink);border-radius:3px;box-shadow:0 18px 40px #06304d59}
-.back h2{font-size:2.1rem;line-height:1.1}
-.back p{margin-top:6px}
-.number{display:block;margin-top:16px;font-size:clamp(1.25rem,5.6vw,1.6rem);font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums;white-space:nowrap}
-.btn{display:inline-block;min-height:48px;margin-top:12px;padding:11px 22px;border:0;border-radius:6px;background:var(--jacket);color:#fff;font:600 1rem/26px "Golos Text",system-ui,sans-serif;text-decoration:none;cursor:pointer}
-.btn:hover{background:#a92e10}
-.stamp{align-self:start;text-align:center}
-/* Perforation is painted on the frame, behind the QR. Never mask this box: it cuts the code. */
-.stamp div{width:240px;height:240px;padding:16px;background:radial-gradient(circle 5px,#fff 94%,#0000) -8px -8px/16px 16px var(--shirt)}
-.stamp img{display:block;width:208px;height:208px}
-.stamp a{display:inline-block;padding:10px 4px;font-weight:600}
-
-.rink{background:var(--snow);border-radius:50% 50% 0 0/72px 72px 0 0;padding-block:84px 56px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px 72px}
-.rink h2{font-size:2.3rem;line-height:1.1;color:var(--sky)}
-.rink p{margin-top:12px;max-width:60ch}
-.rink ol{margin-top:12px;padding-left:1.3em}
-.rink li+li{margin-top:12px}
-.rink li::marker{font-weight:600;color:var(--jacket)}
-footer{margin-top:60px;padding-top:40px;border-top:2px solid var(--ice);display:flex;flex-wrap:wrap;gap:28px 72px;justify-content:space-between;align-items:end}
-footer .sign{font:400 1.9rem/1.2 var(--script);word-spacing:-.12em;color:var(--jacket);margin:0}
-footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weight:600}
-
-@media (max-width:860px){
-  .hero{grid-template-columns:1fr;gap:18px;padding-block:22px 44px}
-  .front{width:112px;border-width:6px;margin-inline:auto}
-  .intro p{margin-top:12px}
-  .back{margin-top:20px}
-  .cols{grid-template-columns:1fr}
-  .rink{border-radius:50% 50% 0 0/32px 32px 0 0;padding-top:56px}
-}
-@media (max-width:600px){
-  .back{grid-template-columns:1fr;padding:22px}
-  .btn{width:100%;text-align:center}
-  .stamp{justify-self:center}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<nav class="switch wrap" aria-label="After and before">
+  <a href="/" aria-current="page">After: what we did</a>
+  <a href="before.html">Before: what we planned</a>
+</nav>
 <main>
   <div class="hero wrap">
     <img class="front" src="postcard.jpg" width="686" height="1000" alt="Happy New Year postcard: a bear on ice skates carries a hare holding a fir branch">
     <div class="intro">
-      <h1>25 kids in Naryn are waiting for New Year</h1>
-      <p>Some of them live with disabilities or illnesses. Some are from families where there is not enough money even for the basic things. But they are kids first of all: they want to play, laugh and open a New Year present the way every kid deserves to.</p>
+      <h1>25 kids in Naryn had their New Year</h1>
+      <p>On Friday, December 25, 2026 they came to the University of Central Asia (UCA) campus. There was pizza, music, games, Ded Moroz and Snegurochka, and every kid went home with a gift bag. Before that we brought New Year food to families in need. Thank You to everyone who made it happen!</p>
 
-      <section class="back" aria-labelledby="donate">
-        <div>
-          <h2 id="donate">Donate any amount</h2>
-          <p>Every som matters. Last day: <strong style="white-space:nowrap">December 9, 2026</strong>.</p>
-          <span class="number" id="card">4169 5853 7209 6403</span>
-          <span>Optima card</span><br>
-          <button class="btn" id="copy" type="button" aria-live="polite">Copy card number</button>
+      <section class="back totals" aria-label="Main numbers">
+        <div class="raised">
+          <p class="big">118,867.52 <small>KGS</small></p>
+          <p>raised from donations. We hoped for 80,000 to 100,000.</p>
         </div>
-        <div class="stamp">
-          <div><img src="optima-qr.png" width="208" height="208" alt="Optima payment QR code"></div>
-          <a href="optima-qr.png" download="optima-qr.png">Save QR for bank app</a>
-        </div>
+        <dl>
+          <div><dt>kids celebrated</dt><dd>25</dd></div>
+          <div><dt>families got food or medicine</dt><dd>17</dd></div>
+          <div><dt>KGS of donations left</dt><dd>0</dd></div>
+        </dl>
       </section>
     </div>
   </div>
 
   <div class="rink">
     <div class="wrap">
+
+      <section aria-labelledby="spent">
+        <h2 id="spent">Where the money went</h2>
+        <p>We spent <strong>130,444.28 KGS</strong>: all 118,867.52 from donations, and 11,576.76 that our team added so every kid could get a full envelope.</p>
+        <div class="split" aria-hidden="true"><i class="kids" style="flex:70856.14"></i><i class="fam" style="flex:59588.14"></i></div>
+        <div class="legend">
+          <span><i class="kids"></i>Kids 70,856.14 KGS (54%)</span>
+          <span><i class="fam"></i>Families 59,588.14 KGS (46%)</span>
+        </div>
+        <table id="out">
+          <thead><tr><th scope="col">What</th><th scope="col">When</th><th scope="col" class="n">KGS</th></tr></thead>
+          <tbody class="kids">
+            <tr><th scope="row">Envelopes for the kids' families<small>25 envelopes, 1,000 in each</small><i style="width:44.2%"></i></th><td>Dec&nbsp;25</td><td class="n">25,000.00</td></tr>
+            <tr><th scope="row">25 gift bags<small>about 934 for each kid, before sweets</small><i style="width:41.3%"></i></th><td>Dec&nbsp;11</td><td class="n">23,347.00</td></tr>
+            <tr><th scope="row">Sweets and small things for the event<small>sweets, hair clips, beads, paper envelopes, the beard, things for the games</small><i style="width:23%"></i></th><td>Dec&nbsp;23</td><td class="n">13,009.14</td></tr>
+            <tr><th scope="row">Ded Moroz and Snegurochka costumes<i style="width:16.8%"></i></th><td>Dec&nbsp;11</td><td class="n">9,500.00</td></tr>
+          </tbody>
+          <tbody class="fam">
+            <tr><th scope="row">Food for 16 families<small>about 3,537 for each family</small><i style="width:100%"></i></th><td>Dec&nbsp;19 and&nbsp;20</td><td class="n">56,588.14</td></tr>
+            <tr><th scope="row">Medicine for 1 family<i style="width:5.3%"></i></th><td>Dec&nbsp;22</td><td class="n">3,000.00</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row" colspan="2">Total spent</th><td class="n">130,444.28</td></tr></tfoot>
+        </table>
+        <p class="note">Petrol for the deliveries and other small running costs were paid by our team. Taken from donations for that: 0.</p>
+      </section>
+
       <div class="cols">
         <section>
-          <h2>Where Your money goes</h2>
-          <ol>
-            <li><strong>A gift for every kid, around 1,000 som each.</strong> Sketchbook, pencils, socks, puzzle, fairy tales, beads, hair clips for the girls, sweets and something handmade.</li>
-            <li><strong>Everything else goes to the kids and their families as money.</strong> The celebration ends in 2 hours but the winter in Naryn does not. Each family knows best what it needs, so we will give the money to them directly, in cash or through their own QR.</li>
-          </ol>
+          <h2>What every kid got</h2>
+          <ul>
+            <li>A book of fairy tales, a colouring book and an album</li>
+            <li>Pencils and plasticine</li>
+            <li>A puzzle</li>
+            <li>2 pairs of socks</li>
+            <li>A toy for the New Year tree and a reindeer headband</li>
+            <li>Sweets</li>
+            <li>1,000 KGS in an envelope, given to the parents</li>
+          </ul>
         </section>
         <section>
-          <h2>What we are planning</h2>
-          <p>A 2 hour New Year celebration on the University of Central Asia (UCA) campus in Naryn: music, performances, games and art. UCA is in the final stage of confirming it. We will share the exact day once we have it.</p>
-          <p>We already have <strong>40,000 KGS</strong> from AGENTS.inc and a person who wanted to stay anonymous. Thank You from all of us!</p>
-        </section>
-        <section>
-          <h2>You will see where every som went</h2>
-          <p>Within a week after the celebration we will share the full report with photos, receipts and documents.</p>
-        </section>
-        <section>
-          <h2>Other ways to help</h2>
-          <p>Make a gift with Your own hands: we are arranging a day and the materials on campus. Cash is also ok. For both, text us on <a href="https://wa.me/992928481064">WhatsApp</a>.</p>
+          <h2>What the families got</h2>
+          <p>More than 74 people live in these 17 families. We took food to homes in Naryn, in Alysh and in a village 40 to 45 km away.</p>
+          <dl class="food">
+            <div><dt>flour</dt><dd>305 kg</dd></div>
+            <div><dt>cooking oil</dt><dd>54 litres</dd></div>
+            <div><dt>sugar</dt><dd>54 kg</dd></div>
+            <div><dt>pasta</dt><dd>52 kg</dd></div>
+            <div><dt>salt</dt><dd>16 kg</dd></div>
+            <div><dt>soap</dt><dd>32 bars</dd></div>
+          </dl>
+          <p>11 bags also had buckwheat, semolina, cookies, sweets, peanuts and toilet paper. The other 5 had tea and washing powder.</p>
         </section>
       </div>
+
+      <section aria-labelledby="raised">
+        <h2 id="raised">How we raised it</h2>
+        <p>9 people sent <strong>53,575 KGS</strong> straight to the card. Another <strong>65,292.52 KGS</strong> was collected by our team and moved there. The biggest gifts were 40,000, the smallest was 20, and every one of them counted.</p>
+        <table id="in">
+          <thead><tr><th scope="col">From</th><th scope="col">When</th><th scope="col" class="n">KGS</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;3</td><td class="n">20.00</td></tr>
+            <tr><th scope="row">AGENTS.inc and a person who wanted to stay anonymous<small>collected by our team</small></th><td>Dec&nbsp;3</td><td class="n">40,000.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;4</td><td class="n">500.00</td></tr>
+            <tr><th scope="row">Collected by our team</th><td>Dec&nbsp;4</td><td class="n">11,255.52</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;4</td><td class="n">40,000.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;4</td><td class="n">555.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;11</td><td class="n">2,500.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;11</td><td class="n">5,000.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;11</td><td class="n">1,000.00</td></tr>
+            <tr><th scope="row">Collected by our team</th><td>Dec&nbsp;15</td><td class="n">5,000.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;16</td><td class="n">1,000.00</td></tr>
+            <tr><th scope="row">Straight to the card</th><td>Dec&nbsp;17</td><td class="n">3,000.00</td></tr>
+            <tr><th scope="row">Collected by our team</th><td>Dec&nbsp;17</td><td class="n">13,111.00</td></tr>
+            <tr><th scope="row">Minus our own money for petrol<small>it passed through the same card, so we do not count it as a donation</small></th><td>Dec&nbsp;20</td><td class="n">−4,074.00</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row" colspan="2">Total raised</th><td class="n">118,867.52</td></tr></tfoot>
+        </table>
+      </section>
+
+      <section aria-labelledby="plan">
+        <h2 id="plan">What we planned and what we did</h2>
+        <table id="plan-table">
+          <thead><tr><th scope="col">We planned</th><th scope="col">We did</th></tr></thead>
+          <tbody>
+            <tr><td>Raise 80,000 to 100,000 KGS</td><td><strong>118,867.52 KGS</strong></td></tr>
+            <tr><td>A 2 hour celebration on campus</td><td>December 25, 14:00 to 16:00 in the Dining Hall</td></tr>
+            <tr><td>A gift of around 1,000 KGS for each of 25 kids</td><td>25 gift bags</td></tr>
+            <tr><td>Everything else to the kids and their families as money</td><td>25 envelopes of 1,000 KGS. We also helped 17 more families: food for 16 and medicine for 1</td></tr>
+            <tr><td>A full report within a week</td><td>This page. Photos will be added once they are ready</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="cols">
+        <section>
+          <h2>Who made it happen</h2>
+          <p><strong>Aruzhan</strong> started this. The idea, most of the work and the heart of it all are hers. She was also our Snegurochka.</p>
+          <p>Our team: <strong>Manu</strong>, <strong>Arisbek</strong> (Ded Moroz), <strong>Aynazik</strong> (host), <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil Dippel</strong> and more students who helped.</p>
+        </section>
+        <section>
+          <h2>Thank You</h2>
+          <p>To everyone who donated, every single som.</p>
+          <p>To UCA for the pizza and drinks, the buses, the hall and the sound. UCA covered these, so they are not in the numbers above.</p>
+          <p>To Kaken eje, Meerim eje, Siren eje, Kuban baike, and Kairat and his friend for helping us reach the kids and the families.</p>
+        </section>
+      </div>
+
       <footer>
         <div>
-          <p>Questions, suggestions or anything else:</p>
+          <p>Donations and payments are counted from the bank statement of the collection card, December 3 to 25, 2026. We do not publish the names of private donors, kids or families. Questions:</p>
           <div class="links"><a href="https://wa.me/992928481064">WhatsApp</a></div>
         </div>
         <p class="sign">Happy New Year to You and Your family!<br>Arueee and ManuTalks</p>
@@ -130,19 +160,5 @@ footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weigh
     </div>
   </div>
 </main>
-<script>
-const btn = document.getElementById('copy'), card = document.getElementById('card');
-btn.onclick = async () => {
-  try {
-    await navigator.clipboard.writeText(card.textContent.replace(/\s/g, ''));
-    btn.textContent = 'Card number copied';
-  } catch {
-    // Some in-app browsers block the clipboard: select the number instead.
-    getSelection().selectAllChildren(card);
-    btn.textContent = 'Number selected, copy it';
-  }
-  setTimeout(() => btn.textContent = 'Copy card number', 2500);
-};
-</script>
 </body>
 </html>

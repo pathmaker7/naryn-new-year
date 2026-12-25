@@ -1,0 +1,108 @@
+@font-face{font-family:"Golos Text";font-weight:400;font-display:swap;src:url(golos-400.woff2) format("woff2")}
+@font-face{font-family:"Golos Text";font-weight:600;font-display:swap;src:url(golos-400.woff2) format("woff2")}
+@font-face{font-family:"Marck Script";font-weight:400;font-display:swap;src:url(marck.woff2) format("woff2")}
+/* Colours come from the postcard: sky, snow, jacket, shirt. */
+:root{--sky:#0f6aa3;--snow:#f3fafe;--ink:#10324c;--jacket:#c93a17;--shirt:#ffcb45;--ice:#b9dcee;--script:"Marck Script",cursive}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 1.0625rem/1.6 "Golos Text",system-ui,sans-serif}
+h1,h2,p,ol{margin:0}
+p,li{text-wrap:pretty}
+h1,h2{font-family:var(--script);font-weight:400;word-spacing:-.12em;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--shirt);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+.hero{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:40px 72px;align-items:center;padding-block:56px 64px}
+.front{width:100%;height:auto;display:block;border:10px solid #fff;border-radius:3px;transform:rotate(-3deg);box-shadow:0 18px 40px #06304d73}
+.intro{color:#fff}
+h1{font-size:clamp(2.7rem,5.4vw,4.4rem);line-height:1.02}
+.intro p{max-width:58ch;margin-top:18px}
+
+.back{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:32px;margin-top:30px;padding:28px;background:#fff;color:var(--ink);border-radius:3px;box-shadow:0 18px 40px #06304d59}
+.back h2{font-size:2.1rem;line-height:1.1}
+.back p{margin-top:6px}
+.number{display:block;margin-top:16px;font-size:clamp(1.25rem,5.6vw,1.6rem);font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums;white-space:nowrap}
+.btn{display:inline-block;min-height:48px;margin-top:12px;padding:11px 22px;border:0;border-radius:6px;background:var(--jacket);color:#fff;font:600 1rem/26px "Golos Text",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#a92e10}
+.stamp{align-self:start;text-align:center}
+/* Perforation is painted on the frame, behind the QR. Never mask this box: it cuts the code. */
+.stamp div{width:240px;height:240px;padding:16px;background:radial-gradient(circle 5px,#fff 94%,#0000) -8px -8px/16px 16px var(--shirt)}
+.stamp img{display:block;width:208px;height:208px}
+.stamp a{display:inline-block;padding:10px 4px;font-weight:600}
+
+.rink{background:var(--snow);border-radius:50% 50% 0 0/72px 72px 0 0;padding-block:84px 56px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px 72px}
+.rink h2{font-size:2.3rem;line-height:1.1;color:var(--sky)}
+.rink p{margin-top:12px;max-width:60ch}
+.rink ol{margin-top:12px;padding-left:1.3em}
+.rink li+li{margin-top:12px}
+.rink li::marker{font-weight:600;color:var(--jacket)}
+footer{margin-top:60px;padding-top:40px;border-top:2px solid var(--ice);display:flex;flex-wrap:wrap;gap:28px 72px;justify-content:space-between;align-items:end}
+footer .sign{font:400 1.9rem/1.2 var(--script);word-spacing:-.12em;color:var(--jacket);margin:0}
+footer .links a{display:inline-block;padding:10px 0;margin-right:24px;font-weight:600}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:18px;padding-block:22px 44px}
+  .front{width:112px;border-width:6px;margin-inline:auto}
+  .intro p{margin-top:12px}
+  .back{margin-top:20px}
+  .cols{grid-template-columns:1fr}
+  .rink{border-radius:50% 50% 0 0/32px 32px 0 0;padding-top:56px}
+}
+@media (max-width:600px){
+  .back{grid-template-columns:1fr;padding:22px}
+  .btn{width:100%;text-align:center}
+  .stamp{justify-self:center}
+}
+
+/* After and before switch, on both pages */
+.switch{display:flex;gap:4px;margin-top:20px;padding:4px;width:fit-content;max-width:calc(100% - 40px);background:#06304d66;border-radius:8px}
+.switch a{padding:10px 18px;border-radius:6px;color:#fff;font-weight:600;line-height:1.3;text-decoration:none;text-align:center}
+.switch a:hover{background:#ffffff1f}
+.switch [aria-current]{background:#fff;color:var(--ink)}
+.back.closed{grid-template-columns:1fr}
+
+/* After page */
+.back.totals{grid-template-columns:1fr;gap:20px}
+.totals .big{margin:0;font-size:clamp(2.2rem,6vw,3.2rem);font-weight:600;line-height:1.1;white-space:nowrap}
+.totals .big small{font-size:.45em}
+.back.totals .raised p+p{margin-top:4px}
+.totals dl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0;padding-top:20px;border-top:2px solid var(--ice)}
+.totals dl div,.food div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+dt{line-height:1.35}
+dd{margin:0;font-weight:600}
+.totals dd{font-size:2rem;line-height:1.2}
+.rink .wrap>section,.rink .wrap>.cols{margin-top:64px}
+.rink .wrap>:first-child{margin-top:0}
+.rink ul{margin:12px 0 0;padding-left:1.2em}
+.rink ul li+li{margin-top:6px}
+.food{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0 0}
+.food dd{font-size:1.35rem;line-height:1.25}
+.split{display:flex;gap:2px;height:28px;margin-top:22px}
+.split i:first-child{border-radius:4px 0 0 4px}
+.split i:last-child{border-radius:0 4px 4px 0}
+i.kids,tbody.kids i{background:var(--jacket)}
+i.fam,tbody.fam i{background:var(--sky)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:10px;font-weight:600}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:8px;border-radius:3px}
+table{width:100%;margin-top:22px;border-collapse:collapse}
+th,td{padding:12px 16px 12px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--ice)}
+thead th{padding-block:6px;font-size:.9375rem}
+tbody th{font-weight:400}
+th small{display:block;font-size:.9375rem;line-height:1.4;color:#3d5a70}
+td{white-space:nowrap}
+.n{padding-right:0;text-align:right;font-variant-numeric:tabular-nums}
+#out tbody th{width:64%}
+#out tbody i{display:block;height:10px;min-width:4px;margin-top:8px;border-radius:0 4px 4px 0}
+tfoot th,tfoot td{border-bottom:0;font-weight:600;font-size:1.1875rem}
+#plan-table td{width:50%;white-space:normal}
+#in{max-width:760px}
+.note{font-size:.9375rem}
+@media (max-width:600px){
+  .switch{width:auto}
+  .switch a{flex:1;padding:10px 8px}
+  .totals dl,.food{gap:14px}
+  th,td{padding-right:10px}
+  #out tbody th{width:auto}
+  td:not(.n){white-space:normal}
+}
