@@ -3,9 +3,11 @@
 # ///
 """Puts photos on the site. Drop them into photo-inbox/kids and photo-inbox/families, then: uv run photos.py
 Each photo is turned upright, made smaller and saved without its hidden data (a phone writes the GPS place into it).
+Every head gets a sticker, painted into the file. The places are in stickers.json: "kind/file name": [[x, y, size], ...],
+all as a part of the photo's width. A photo that is not in that list stops the run, so no face goes online by accident.
 To take a photo off the site, delete it from the inbox and run this again."""
-import math, pathlib, re, shutil, sys
-from PIL import Image, ImageOps, ImageStat
+import json, math, pathlib, random, re, shutil, sys
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps, ImageStat
 from pillow_heif import register_heif_opener
 
 register_heif_opener()
@@ -21,6 +23,33 @@ def brighten(im):
     gamma = min(1, max(.72, math.log(115 / 255) / math.log(max(mean, 1) / 255)))
     return im.point([round(255 * (v / 255) ** gamma) for v in range(256)] * 3)
 
+STICKERS = json.loads((here / "stickers.json").read_text())
+ANIMALS = "🐻🐼🐨🐯🦁🐸🐵🐶🐱🐰🦊🐷🐮🐹🐭"
+FONT = ImageFont.truetype("/System/Library/Fonts/Apple Color Emoji.ttc", 160)
+
+def sticker(animal, size):
+    im = Image.new("RGBA", (200, 200))
+    ImageDraw.Draw(im).text((100, 100), animal, font=FONT, embedded_color=True, anchor="mm")
+    solid = im.getchannel("A").point(lambda v: 255 * (v > 128)).filter(ImageFilter.MinFilter(9)).filter(ImageFilter.MaxFilter(11))
+    im.putalpha(ImageChops.darker(im.getchannel("A"), solid))  # the font draws a stray dot next to some animals
+    im = im.crop(im.getbbox()).resize((size, size), Image.LANCZOS)
+    edge = max(2, size // 28)
+    big = Image.new("RGBA", (size + 4 * edge,) * 2)
+    big.paste(im, (2 * edge, 2 * edge))
+    border = big.getchannel("A").filter(ImageFilter.MaxFilter(2 * edge + 1))
+    out = Image.new("RGBA", big.size, "white")
+    out.putalpha(border)
+    return Image.alpha_composite(out, big)
+
+def cover(im, name):
+    if name not in STICKERS:
+        sys.exit(f"{name}: not in stickers.json. Add its heads there, or [] when nobody is in the photo")
+    pick = random.Random(name).sample(ANIMALS, len(ANIMALS))
+    for i, (x, y, d) in enumerate(sorted(STICKERS[name], key=lambda s: s[2])):
+        s = sticker(pick[i % len(pick)], max(24, round(d * im.width * 1.3)))
+        im.paste(s, (round(x * im.width - s.width / 2), round((y - d * .04) * im.width - s.height / 2)), s)
+    return im
+
 for kind in ALT:
     inbox, out = here / "photo-inbox" / kind, here / "photos" / kind
     inbox.mkdir(parents=True, exist_ok=True)
@@ -30,7 +59,7 @@ for kind in ALT:
     for i, f in enumerate(sorted(x for x in inbox.iterdir() if x.suffix.lower() in TYPES), 1):
         im = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
         im.thumbnail((1600, 1600))
-        im = brighten(im)
+        im = cover(brighten(im), f"{kind}/{f.stem}")
         clean = Image.new("RGB", im.size)
         clean.paste(im)
         clean.save(out / f"{i:02}.jpg", quality=82)
