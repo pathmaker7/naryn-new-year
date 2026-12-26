@@ -865,10 +865,6 @@ The presents from the market in Bishkek
 Подарки с рынка в Бишкеке
 Die Geschenke vom Markt in Bischkek
 
-Fairy tales in Russian and Kyrgyz
-Сказки на русском и кыргызском
-Märchen auf Russisch und Kirgisisch
-
 3D puzzles
 3D пазлы
 3D-Puzzles
@@ -881,9 +877,9 @@ The New Year shop
 Новогодний магазин
 Der Neujahrsladen
 
-Manu tries on the costume
-Ману примеряет костюм
-Manu probiert das Kostüm an
+Inside the gift bags
+Что внутри пакетов
+In den Geschenktüten
 
 The gift bags are ready
 Пакеты с подарками готовы

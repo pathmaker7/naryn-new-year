@@ -16,8 +16,8 @@ here = here if here.is_dir() else here.parent
 ALT = {"kids": "The New Year celebration for the kids at UCA", "families": "New Year help for the families",
        "prep": "Getting ready for the celebration", "shop": "Food shopping for the families"}
 CAPTIONS = {  # inbox file name: what a visitor reads under the photo
-    "01-market": "The presents from the market in Bishkek", "02-tales": "Fairy tales in Russian and Kyrgyz", "03-puzzles": "3D puzzles",
-    "04-headbands": "Choosing the headbands", "05-shop": "The New Year shop", "06-costume": "Manu tries on the costume",
+    "01-market": "The presents from the market in Bishkek", "03-puzzles": "3D puzzles",
+    "04-headbands": "Choosing the headbands", "05-shop": "The New Year shop", "065-inside": "Inside the gift bags",
     "07-bags": "The gift bags are ready", "08-dedmoroz": "Ded Moroz with the gift bags", "09-beard": "A beard made by hand",
     "10-lift": "Snegurochka and Ded Moroz in the lift", "01-globus": "Packing at the Globus store", "02-bags": "Flour, oil and full bags",
     "03-cart": "Food for the bags", "04-carts": "Three full carts"}
