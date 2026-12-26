@@ -393,9 +393,9 @@ Friday, December 25, 2026, 14:00 to 16:00 in the Dining Hall of the University o
 Пятница, 25 декабря 2026 года, с 14:00 до 16:00 в столовой Университета Центральной Азии (УЦА) в Нарыне. Пришли все 25 детей.
 Freitag, 25. Dezember 2026, 14:00 bis 16:00 Uhr in der Mensa der University of Central Asia (UCA) in Naryn. Alle 25 Kinder waren da.
 
-Photos
-Фото
-Fotos
+Photos of the day
+Фото с праздника
+Fotos vom Fest
 
 The plan of the day
 План дня
@@ -745,9 +745,9 @@ From December 19 to 23, 2026 we brought food to 16 families in need and helped 1
 С 19 по 23 декабря 2026 года мы привезли продукты 16 семьям, которым сейчас трудно, и помогли ещё 1 семье с лекарствами. В этих семьях больше 74 человек.
 Vom 19. bis 23. Dezember 2026 haben wir 16 Familien in Not Lebensmittel gebracht und 1 weiteren Familie mit Medikamenten geholfen. In diesen Familien leben mehr als 74 Menschen.
 
-The food deliveries, the shopping and the packed bags. We put stickers on the faces, because these are the private lives of real people.
-Доставка продуктов, покупки и собранные пакеты. Мы закрыли лица стикерами, потому что это личная жизнь реальных людей.
-Die Lieferungen, der Einkauf und die gepackten Tüten. Die Gesichter haben wir mit Stickern verdeckt, denn das ist das Privatleben echter Menschen.
+Some of the families and the packed car. We put stickers on the faces, because these are the private lives of real people.
+Некоторые из этих семей и загруженная машина. Мы закрыли лица стикерами, потому что это личная жизнь реальных людей.
+Einige der Familien und das volle Auto. Die Gesichter haben wir mit Stickern verdeckt, denn das ist das Privatleben echter Menschen.
 
 How it went
 Как это было
@@ -852,6 +852,82 @@ Insgesamt für die Familien
 Petrol for the deliveries (4,074 KGS) was donated by our own team. Nobody else's donation was used for it.
 Бензин для доставки (4,074 сома) оплатила наша команда как своё пожертвование. Чужие пожертвования на это не тратили.
 Das Benzin für die Fahrten (4,074 KGS) hat unser eigenes Team gespendet. Dafür wurde keine andere Spende benutzt.
+
+How we got ready
+Как мы готовились
+Wie wir uns vorbereitet haben
+
+The shops, the presents, the costumes and a beard made by hand.
+Магазины, подарки, костюмы и борода, сделанная вручную.
+Die Läden, die Geschenke, die Kostüme und ein selbst gemachter Bart.
+
+The presents from the market in Bishkek
+Подарки с рынка в Бишкеке
+Die Geschenke vom Markt in Bischkek
+
+Fairy tales in Russian and Kyrgyz
+Сказки на русском и кыргызском
+Märchen auf Russisch und Kirgisisch
+
+3D puzzles
+3D пазлы
+3D-Puzzles
+
+Choosing the headbands
+Выбираем ободки
+Wir suchen die Haarreifen aus
+
+The New Year shop
+Новогодний магазин
+Der Neujahrsladen
+
+Manu tries on the costume
+Ману примеряет костюм
+Manu probiert das Kostüm an
+
+The gift bags are ready
+Пакеты с подарками готовы
+Die Geschenktüten sind fertig
+
+Ded Moroz with the gift bags
+Дед Мороз с подарками
+Väterchen Frost mit den Geschenktüten
+
+A beard made by hand
+Борода, сделанная вручную
+Ein selbst gemachter Bart
+
+Snegurochka and Ded Moroz in the lift
+Снегурочка и Дед Мороз в лифте
+Snegurotschka und Väterchen Frost im Aufzug
+
+Bringing the food
+Везём продукты
+Wir bringen die Lebensmittel
+
+The shopping
+Покупки
+Der Einkauf
+
+Flour, oil, sugar, pasta and more for 16 families.
+Мука, масло, сахар, макароны и другое для 16 семей.
+Mehl, Öl, Zucker, Nudeln und mehr für 16 Familien.
+
+Packing at the Globus store
+Собираем пакеты в «Глобусе»
+Wir packen im Globus-Markt
+
+Flour, oil and full bags
+Мука, масло и полные пакеты
+Mehl, Öl und volle Tüten
+
+Food for the bags
+Продукты для пакетов
+Lebensmittel für die Tüten
+
+Three full carts
+Три полные тележки
+Drei volle Einkaufswagen
 """
 BLOCKS = [b.split("\n") for b in TEXT.strip().split("\n\n")]
 for b in BLOCKS:
@@ -860,10 +936,12 @@ WORDS = {"ru": {b[0]: b[1] for b in BLOCKS}, "de": {b[0]: b[2] for b in BLOCKS}}
 RULES = {  # short texts that differ only in their numbers
     "ru": [(r"([+−]?\s?[\d,.]+) KGS", r"\1 сома"), (r"about ([\d,.]+)", r"около \1"), (r"(\d+) kg", r"\1 кг"), (r"Dec&nbsp;(\d+)(, \d\d:\d\d|)", r"\1&nbsp;дек.\2"),
            (r"KGS", "сомов"), (r"(<strong>)([\d,.]+) KGS(</strong>)", r"\1\2 сома\3"),
-           (r"The New Year celebration for the kids at UCA, photo (\d+)", r"Новогодний праздник для детей в УЦА, фото \1"), (r"New Year help for the families, photo (\d+)", r"Новогодняя помощь семьям, фото \1")],
+           (r"The New Year celebration for the kids at UCA, photo (\d+)", r"Новогодний праздник для детей в УЦА, фото \1"), (r"New Year help for the families, photo (\d+)", r"Новогодняя помощь семьям, фото \1"),
+           (r"Getting ready for the celebration, photo (\d+)", r"Готовимся к празднику, фото \1"), (r"Food shopping for the families, photo (\d+)", r"Покупаем продукты для семей, фото \1")],
     "de": [(r"([+−]?\s?[\d,.]+) KGS", r"\1 KGS"), (r"about ([\d,.]+)", r"etwa \1"), (r"(\d+) kg", r"\1 kg"), (r"Dec&nbsp;(\d+)(, \d\d:\d\d|)", r"\1.&nbsp;Dez.\2"),
            (r"KGS", "KGS"), (r"(<strong>)([\d,.]+) KGS(</strong>)", r"\1\2 KGS\3"),
-           (r"The New Year celebration for the kids at UCA, photo (\d+)", r"Das Neujahrsfest für die Kinder an der UCA, Foto \1"), (r"New Year help for the families, photo (\d+)", r"Neujahrshilfe für die Familien, Foto \1")]}
+           (r"The New Year celebration for the kids at UCA, photo (\d+)", r"Das Neujahrsfest für die Kinder an der UCA, Foto \1"), (r"New Year help for the families, photo (\d+)", r"Neujahrshilfe für die Familien, Foto \1"),
+           (r"Getting ready for the celebration, photo (\d+)", r"Vorbereitung auf das Fest, Foto \1"), (r"Food shopping for the families, photo (\d+)", r"Einkauf für die Familien, Foto \1")]}
 ANY = r'((?:<a [^>]*>)?AGENTS\.inc(?:</a>)?(?: \(\d+ USD\))?|\d+ USD \+ \d+ USD)'  # the same in every language
 missing = set()
 

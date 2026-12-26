@@ -13,7 +13,14 @@ from pillow_heif import register_heif_opener
 register_heif_opener()
 here = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else __file__).resolve()
 here = here if here.is_dir() else here.parent
-ALT = {"kids": "The New Year celebration for the kids at UCA", "families": "New Year help for the families"}
+ALT = {"kids": "The New Year celebration for the kids at UCA", "families": "New Year help for the families",
+       "prep": "Getting ready for the celebration", "shop": "Food shopping for the families"}
+CAPTIONS = {  # inbox file name: what a visitor reads under the photo
+    "01-market": "The presents from the market in Bishkek", "02-tales": "Fairy tales in Russian and Kyrgyz", "03-puzzles": "3D puzzles",
+    "04-headbands": "Choosing the headbands", "05-shop": "The New Year shop", "06-costume": "Manu tries on the costume",
+    "07-bags": "The gift bags are ready", "08-dedmoroz": "Ded Moroz with the gift bags", "09-beard": "A beard made by hand",
+    "10-lift": "Snegurochka and Ded Moroz in the lift", "01-globus": "Packing at the Globus store", "02-bags": "Flour, oil and full bags",
+    "03-cart": "Food for the bags", "04-carts": "Three full carts"}
 TYPES = {".jpg", ".jpeg", ".png", ".heic", ".webp"}
 shown = {}
 
@@ -23,7 +30,7 @@ def brighten(im):
     gamma = min(1, max(.72, math.log(115 / 255) / math.log(max(mean, 1) / 255)))
     return im.point([round(255 * (v / 255) ** gamma) for v in range(256)] * 3)
 
-COVER = {"families"}
+COVER = {"families", "shop"}
 STICKERS = json.loads((here / "stickers.json").read_text())
 FACES = "😊😄🥰😇🤗🌞🌻"  # only kind ones: no animals, some are an insult
 FONT = ImageFont.truetype("/System/Library/Fonts/Apple Color Emoji.ttc", 160)
@@ -66,7 +73,7 @@ for kind in ALT:
         clean = Image.new("RGB", im.size)
         clean.paste(im)
         clean.save(out / f"{i:02}.jpg", quality=82)
-        shown[kind].append((f"photos/{kind}/{i:02}.jpg", *im.size))
+        shown[kind].append((f"photos/{kind}/{i:02}.jpg", *im.size, CAPTIONS.get(f.stem, "")))
     skipped = [x.name for x in inbox.iterdir() if x.suffix.lower() not in TYPES and not x.name.startswith(".")]
     print(kind, len(shown[kind]), "photos", f"(skipped, not a photo: {skipped})" if skipped else "")
 
@@ -75,10 +82,10 @@ def block(m):
     pics = shown[kind][: limit or None]
     body = '<p class="soon">Photos are coming soon</p>'
     if pics:
-        tall = " tall" if any(h > w for _, w, h in pics) else ""
+        tall = " tall" if any(h > w for _, w, h, _ in pics) else ""
         body = f'<div class="photos{tall}">' + "".join(
-            f'<a href="{p}"{' class="land"' if tall and w > h else ''}><img src="{p}" width="{w}" height="{h}" loading="lazy" alt="{ALT[kind]}, photo {i}"></a>'
-            for i, (p, w, h) in enumerate(pics, 1)) + "</div>"
+            f'<a href="{p}"{' class="land"' if tall and w > h else ''}><img src="{p}" width="{w}" height="{h}" loading="lazy" alt="{ALT[kind]}, photo {i}">{f"<span>{c}</span>" if c else ""}</a>'
+            for i, (p, w, h, c) in enumerate(pics, 1)) + "</div>"
     return f"<!-- photos:{kind}:{limit} -->{body}<!-- /photos -->"
 
 for name in ("index.html", "kids.html", "families.html"):
