@@ -3,7 +3,7 @@
 # ///
 """Puts photos on the site. Drop them into photo-inbox/kids and photo-inbox/families, then: uv run photos.py
 Each photo is turned upright, made smaller and saved without its hidden data (a phone writes the GPS place into it).
-With COVER = True every head gets a sticker, painted into the file (off since 2026-12-27, Aruzhan and Manu decided so). The places are in stickers.json: "kind/file name": [[x, y, size], ...],
+Every head in the kinds named in COVER gets a sticker, painted into the file: the families yes, the kids event no (Aruzhan and Manu, 2026-12-27). The places are in stickers.json: "kind/file name": [[x, y, size], ...],
 all as a part of the photo's width. A photo that is not in that list stops the run, so no face goes online by accident.
 To take a photo off the site, delete it from the inbox and run this again."""
 import json, math, pathlib, random, re, shutil, subprocess, sys
@@ -23,16 +23,16 @@ def brighten(im):
     gamma = min(1, max(.72, math.log(115 / 255) / math.log(max(mean, 1) / 255)))
     return im.point([round(255 * (v / 255) ** gamma) for v in range(256)] * 3)
 
-COVER = False
+COVER = {"families"}
 STICKERS = json.loads((here / "stickers.json").read_text())
-ANIMALS = "🐻🐼🐨🐯🦁🐸🐵🐶🐱🐰🦊🐷🐮🐹🐭"
+FACES = "😊😄🥰😇🤗🌞🌻"  # only kind ones: no animals, some are an insult
 FONT = ImageFont.truetype("/System/Library/Fonts/Apple Color Emoji.ttc", 160)
 
-def sticker(animal, size):
+def sticker(face, size):
     im = Image.new("RGBA", (200, 200))
-    ImageDraw.Draw(im).text((100, 100), animal, font=FONT, embedded_color=True, anchor="mm")
+    ImageDraw.Draw(im).text((100, 100), face, font=FONT, embedded_color=True, anchor="mm")
     solid = im.getchannel("A").point(lambda v: 255 * (v > 128)).filter(ImageFilter.MinFilter(9)).filter(ImageFilter.MaxFilter(11))
-    im.putalpha(ImageChops.darker(im.getchannel("A"), solid))  # the font draws a stray dot next to some animals
+    im.putalpha(ImageChops.darker(im.getchannel("A"), solid))  # the font draws a stray dot next to some emojis
     im = im.crop(im.getbbox()).resize((size, size), Image.LANCZOS)
     edge = max(2, size // 28)
     big = Image.new("RGBA", (size + 4 * edge,) * 2)
@@ -43,11 +43,11 @@ def sticker(animal, size):
     return Image.alpha_composite(out, big)
 
 def cover(im, name):
-    if not COVER:
+    if name.split("/")[0] not in COVER:
         return im
     if name not in STICKERS:
         sys.exit(f"{name}: not in stickers.json. Add its heads there, or [] when nobody is in the photo")
-    pick = random.Random(name).sample(ANIMALS, len(ANIMALS))
+    pick = random.Random(name).sample(FACES, len(FACES))
     for i, (x, y, d) in enumerate(sorted(STICKERS[name], key=lambda s: s[2])):
         s = sticker(pick[i % len(pick)], max(24, round(d * im.width * 1.3)))
         im.paste(s, (round(x * im.width - s.width / 2), round((y - d * .04) * im.width - s.height / 2)), s)
