@@ -90,6 +90,7 @@ td{white-space:nowrap}
 tfoot th,tfoot td{border-bottom:0;font-weight:600;font-size:1.1875rem}
 #plan-table td{width:50%;white-space:normal}
 #in,#who{max-width:760px}
+#who .plus>*{font-weight:400;font-size:1rem}
 #who tbody i{background:var(--sky)}
 #who tbody th{width:74%}
 summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:var(--sky);cursor:pointer}
