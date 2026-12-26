@@ -397,10 +397,6 @@ Photos
 Фото
 Fotos
 
-We put stickers on the faces, because not everyone wants to be on the internet :)
-Мы закрыли лица стикерами, потому что не все хотят быть в интернете :)
-Die Gesichter haben wir mit Stickern verdeckt, denn nicht jeder möchte im Internet sein :)
-
 The plan of the day
 План дня
 Der Tagesplan
@@ -749,9 +745,9 @@ From December 19 to 23, 2026 we brought food to 16 families in need and helped 1
 С 19 по 23 декабря 2026 года мы привезли продукты 16 семьям, которым сейчас трудно, и помогли ещё 1 семье с лекарствами. В этих семьях больше 74 человек.
 Vom 19. bis 23. Dezember 2026 haben wir 16 Familien in Not Lebensmittel gebracht und 1 weiteren Familie mit Medikamenten geholfen. In diesen Familien leben mehr als 74 Menschen.
 
-The food deliveries, the shopping and the packed bags. We put stickers on the faces, because these are the private lives of real people.
-Доставка продуктов, покупки и собранные пакеты. Мы закрыли лица стикерами, потому что это личная жизнь реальных людей.
-Die Lieferungen, der Einkauf und die gepackten Tüten. Die Gesichter haben wir mit Stickern verdeckt, denn das ist das Privatleben echter Menschen.
+The food deliveries, the shopping and the packed bags.
+Доставка продуктов, покупки и собранные пакеты.
+Die Lieferungen, der Einkauf und die gepackten Tüten.
 
 How it went
 Как это было

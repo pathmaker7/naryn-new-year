@@ -3,7 +3,7 @@
 # ///
 """Puts photos on the site. Drop them into photo-inbox/kids and photo-inbox/families, then: uv run photos.py
 Each photo is turned upright, made smaller and saved without its hidden data (a phone writes the GPS place into it).
-Every head gets a sticker, painted into the file. The places are in stickers.json: "kind/file name": [[x, y, size], ...],
+With COVER = True every head gets a sticker, painted into the file (off since 2026-12-27, Aruzhan and Manu decided so). The places are in stickers.json: "kind/file name": [[x, y, size], ...],
 all as a part of the photo's width. A photo that is not in that list stops the run, so no face goes online by accident.
 To take a photo off the site, delete it from the inbox and run this again."""
 import json, math, pathlib, random, re, shutil, subprocess, sys
@@ -23,6 +23,7 @@ def brighten(im):
     gamma = min(1, max(.72, math.log(115 / 255) / math.log(max(mean, 1) / 255)))
     return im.point([round(255 * (v / 255) ** gamma) for v in range(256)] * 3)
 
+COVER = False
 STICKERS = json.loads((here / "stickers.json").read_text())
 ANIMALS = "🐻🐼🐨🐯🦁🐸🐵🐶🐱🐰🦊🐷🐮🐹🐭"
 FONT = ImageFont.truetype("/System/Library/Fonts/Apple Color Emoji.ttc", 160)
@@ -42,6 +43,8 @@ def sticker(animal, size):
     return Image.alpha_composite(out, big)
 
 def cover(im, name):
+    if not COVER:
+        return im
     if name not in STICKERS:
         sys.exit(f"{name}: not in stickers.json. Add its heads there, or [] when nobody is in the photo")
     pick = random.Random(name).sample(ANIMALS, len(ANIMALS))
