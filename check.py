@@ -50,4 +50,6 @@ for p, q in (("index", ""), ("kids", "kids-"), ("families", "families-")):
         assert not left, f"English left in {q}{lang}.html: {left}"
         assert cells(f"{p}.html") == cells(f"{q}{lang}.html"), f"numbers differ in {q}{lang}.html"
         assert not re.search("[\u2013\u2014]", t) and t.count("<img") == (here / f"{p}.html").read_text().count("<img"), f"dash or missing photo in {q}{lang}.html"
+faces = re.search(r'^FACES = "([^"]*)"', (here / "photos.py").read_text(), re.M).group(1)
+assert faces and set(faces) <= set("😊😄😃🥰😇🤗🌞🌻🌸🌟"), f"only kind emojis go on people, never animals: {faces}"
 print("ok: tables add up, the same in 3 languages, no card details")
