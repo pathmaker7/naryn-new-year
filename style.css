@@ -90,7 +90,6 @@ td{white-space:nowrap}
 tfoot th,tfoot td{border-bottom:0;font-weight:600;font-size:1.1875rem}
 #plan-table td{width:50%;white-space:normal}
 #in,#who{max-width:760px}
-#who .plus>*{font-weight:400;font-size:1rem}
 #who tbody i{background:var(--sky)}
 #who tbody th{width:74%}
 summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:var(--sky);cursor:pointer}
@@ -148,3 +147,9 @@ summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:va
   .games th,.games td{padding:0;border:0}
   .games td:last-child{color:#3d5a70}
 }
+
+/* A small "?" whose note opens on hover, tap or keyboard focus */
+.tip{width:24px;height:24px;padding:0;border:1px solid #3d5a70;border-radius:50%;background:none;color:#3d5a70;font:600 .8125rem/1 "Golos Text",system-ui,sans-serif;cursor:help}
+.tip span{position:absolute;z-index:2;left:0;bottom:calc(100% - 4px);width:210px;padding:10px 12px;border-radius:6px;background:var(--ink);color:#fff;font-weight:400;font-size:.9375rem;line-height:1.4;text-align:left;visibility:hidden}
+#sum th{position:relative}
+.tip:hover span,.tip:focus span{visibility:visible}
