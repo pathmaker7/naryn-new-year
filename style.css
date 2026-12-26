@@ -151,5 +151,6 @@ summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:va
 /* A small "?" whose note opens on hover, tap or keyboard focus */
 .tip{width:24px;height:24px;padding:0;border:1px solid #3d5a70;border-radius:50%;background:none;color:#3d5a70;font:600 .8125rem/1 "Golos Text",system-ui,sans-serif;cursor:help}
 .tip span{position:absolute;z-index:2;left:0;bottom:calc(100% - 4px);width:210px;padding:10px 12px;border-radius:6px;background:var(--ink);color:#fff;font-weight:400;font-size:.9375rem;line-height:1.4;text-align:left;visibility:hidden}
-#sum th{position:relative}
+.rink .whisper{position:relative;width:fit-content;margin-top:2px;font-size:.75rem;color:#6b8496}
+.whisper .tip{width:16px;height:16px;border-color:currentColor;color:inherit;font-size:.625rem}
 .tip:hover span,.tip:focus span{visibility:visible}
