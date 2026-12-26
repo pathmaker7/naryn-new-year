@@ -127,6 +127,18 @@ summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:va
 .photos a,.photos img{display:block}
 .photos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
 .reports .photos{grid-template-columns:repeat(3,1fr)}
+/* A gallery with upright photos: a wide one takes two places, so nobody loses their head to a crop */
+.photos.tall{grid-template-columns:repeat(3,1fr)}
+.photos.tall img{height:100%;aspect-ratio:3/4}
+.photos.tall .land{grid-column:span 2}
+.photos.tall .land img{aspect-ratio:auto;height:0;min-height:100%}
+.reports .photos.tall .land{grid-column:auto}
+.reports .photos.tall img,.reports .photos.tall .land img{height:auto;min-height:0;aspect-ratio:4/3;object-position:50% 15%}
+@media (max-width:600px){
+  .photos.tall{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .photos.tall .land img{height:auto;min-height:0;aspect-ratio:4/3}
+  .reports .photos.tall{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 @media (max-width:600px){
   .wide{min-width:760px}
   .games,.games tbody,.games tr,.games th,.games td{display:block}

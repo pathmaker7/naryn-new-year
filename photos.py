@@ -43,8 +43,9 @@ def block(m):
     pics = shown[kind][: limit or None]
     body = '<p class="soon">Photos are coming soon</p>'
     if pics:
-        body = '<div class="photos">' + "".join(
-            f'<a href="{p}"><img src="{p}" width="{w}" height="{h}" loading="lazy" alt="{ALT[kind]}, photo {i}"></a>'
+        tall = " tall" if any(h > w for _, w, h in pics) else ""
+        body = f'<div class="photos{tall}">' + "".join(
+            f'<a href="{p}"{' class="land"' if tall and w > h else ''}><img src="{p}" width="{w}" height="{h}" loading="lazy" alt="{ALT[kind]}, photo {i}"></a>'
             for i, (p, w, h) in enumerate(pics, 1)) + "</div>"
     return f"<!-- photos:{kind}:{limit} -->{body}<!-- /photos -->"
 
