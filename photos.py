@@ -6,7 +6,7 @@ Each photo is turned upright, made smaller and saved without its hidden data (a 
 Every head gets a sticker, painted into the file. The places are in stickers.json: "kind/file name": [[x, y, size], ...],
 all as a part of the photo's width. A photo that is not in that list stops the run, so no face goes online by accident.
 To take a photo off the site, delete it from the inbox and run this again."""
-import json, math, pathlib, random, re, shutil, sys
+import json, math, pathlib, random, re, shutil, subprocess, sys
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps, ImageStat
 from pillow_heif import register_heif_opener
 
@@ -83,3 +83,5 @@ for name in ("index.html", "kids.html", "families.html"):
     text, n = re.subn(r"<!-- photos:(\w+):(\d+) -->.*?<!-- /photos -->", block, page.read_text(), flags=re.S)
     assert n, f"no photo place in {name}"
     page.write_text(text)
+
+subprocess.run([sys.executable, str(here / "languages.py")], check=True)  # the Russian and German pages show the same photos
