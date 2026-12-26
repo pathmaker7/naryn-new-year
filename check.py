@@ -46,7 +46,7 @@ def cells(f):  # every number in every table, written the English way
 for p, q in (("index", ""), ("kids", "kids-"), ("families", "families-")):
     for lang in ("ru", "de"):
         t = (here / f"{q}{lang}.html").read_text()
-        left = re.findall(r"\b(?:and|the|with|for|from|of|to|our)\b", re.sub(r"<[^>]*>", " ", t.split("<body>")[1]))
+        left = re.findall(r"\b(?:and|the|with|for|from|of|to|our)\b", re.sub(r"<[^>]*>", " ", t.split("<body>")[1]).replace("University of Central Asia", ""))
         assert not left, f"English left in {q}{lang}.html: {left}"
         assert cells(f"{p}.html") == cells(f"{q}{lang}.html"), f"numbers differ in {q}{lang}.html"
         assert not re.search("[\u2013\u2014]", t) and t.count("<img") == (here / f"{p}.html").read_text().count("<img"), f"dash or missing photo in {q}{lang}.html"
