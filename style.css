@@ -151,7 +151,11 @@ summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:va
   .games td:last-child{color:#3d5a70}
 }
 
-.rink .whisper{margin-top:2px;font-size:.8125rem;color:#5a7488}
+/* A small ? that shows its text on hover, tap or keyboard focus */
+.tip{position:relative;width:22px;height:22px;margin-left:4px;padding:0;border:0;border-radius:50%;background:var(--ice);color:var(--ink);font:600 .8125rem/22px "Golos Text",system-ui,sans-serif;vertical-align:2px;cursor:help}
+.tip::before{content:"";position:absolute;inset:-11px}
+.tip span{position:absolute;z-index:2;bottom:calc(100% + 8px);left:50%;width:240px;padding:10px 12px;border-radius:6px;background:var(--ink);color:#fff;font-weight:400;font-size:.875rem;line-height:1.4;text-align:left;transform:translateX(-50%);visibility:hidden;opacity:0;transition:opacity .15s}
+.tip:hover span,.tip:focus span{visibility:visible;opacity:1}
 
 .langs{display:flex;justify-content:flex-end;gap:4px;width:min(1120px,100% - 40px);margin-inline:auto;padding-top:14px;color:#fff}
 .langs>*{padding:8px 12px;border-radius:6px;font-weight:400;text-decoration:none}
@@ -162,3 +166,10 @@ summary{width:fit-content;margin-top:18px;padding:8px 0;font-weight:600;color:va
 /* Short captions on the photos that need a word */
 .photos a{position:relative}
 .photos a span{position:absolute;inset:auto 0 0;padding:28px 12px 9px;border-radius:0 0 4px 4px;background:linear-gradient(#0000,#0a2436d9);color:#fff;font-size:.9375rem;line-height:1.3}
+
+/* USD under every KGS amount */
+td.n small{display:block;font-size:.875rem;font-weight:400;line-height:1.4;color:#3d5a70}
+.totals .usd{margin:2px 0 0;font-size:1.25rem;font-weight:600;color:#3d5a70}
+.thanks{padding:32px;border-radius:4px;background:var(--sky);color:#fff}
+.rink .thanks h3{color:var(--shirt);font-size:2.8rem}
+.rink .thanks p{max-width:84ch}

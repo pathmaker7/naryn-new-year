@@ -13,13 +13,13 @@ New Year for 25 kids and 17 families in Naryn
 Новый год для 25 детей и 17 семей в Нарыне
 Neujahr für 25 Kinder und 17 Familien in Naryn
 
-130,444.28 KGS raised. 25 kids celebrated New Year and 17 families got food or medicine. See where every som went.
-Собрано 130,444.28 сома. 25 детей встретили Новый год, 17 семей получили продукты или лекарства. Здесь видно, куда ушёл каждый сом.
-130,444.28 KGS gesammelt. 25 Kinder haben Neujahr gefeiert und 17 Familien haben Lebensmittel oder Medikamente bekommen. Hier steht, wohin jeder Som ging.
+130,444.28 KGS (1,492 USD) raised. 25 kids celebrated New Year and 17 families got food or medicine. See where every som went.
+Собрано 130,444.28 сома (1,492 USD). 25 детей встретили Новый год, 17 семей получили продукты или лекарства. Здесь видно, куда ушёл каждый сом.
+130,444.28 KGS (1,492 USD) gesammelt. 25 Kinder haben Neujahr gefeiert und 17 Familien haben Lebensmittel oder Medikamente bekommen. Hier steht, wohin jeder Som ging.
 
-130,444.28 KGS raised. A celebration for the kids, food and medicine for the families. See where every som went.
-Собрано 130,444.28 сома. Праздник для детей, продукты и лекарства для семей. Здесь видно, куда ушёл каждый сом.
-130,444.28 KGS gesammelt. Ein Fest für die Kinder, Lebensmittel und Medikamente für die Familien. Hier steht, wohin jeder Som ging.
+130,444.28 KGS (1,492 USD) raised. A celebration for the kids, food and medicine for the families. See where every som went.
+Собрано 130,444.28 сома (1,492 USD). Праздник для детей, продукты и лекарства для семей. Здесь видно, куда ушёл каждый сом.
+130,444.28 KGS (1,492 USD) gesammelt. Ein Fest für die Kinder, Lebensmittel und Medikamente für die Familien. Hier steht, wohin jeder Som ging.
 
 Happy New Year postcard: a bear on ice skates carries a hare holding a fir branch
 Новогодняя открытка: медведь на коньках несёт зайца с еловой веткой
@@ -37,13 +37,13 @@ Die wichtigsten Zahlen
 <strong>17 семей</strong>, которым сейчас трудно, получили помощь перед Новым годом: 16 семей продукты и 1 семья лекарства.
 <strong>17 Familien</strong> in Not haben vor Neujahr Hilfe bekommen: 16 Familien Lebensmittel und 1 Familie Medikamente.
 
-Thank You to everyone who made it happen!
-Спасибо всем, благодаря кому это получилось!
-Danke an alle, die das möglich gemacht haben!
+Thank You to everyone who made it happen, and a huge Thank You to the whole UCA staff!
+Спасибо всем, благодаря кому это получилось, и огромное спасибо всем сотрудникам УЦА!
+Danke an alle, die das möglich gemacht haben, und ein riesiges Dankeschön an alle Mitarbeitenden der UCA!
 
-raised from donations. We hoped for 80,000 to 100,000.
-собрано пожертвований. Мы надеялись собрать от 80,000 до 100,000.
-an Spenden gesammelt. Wir hatten auf 80,000 bis 100,000 gehofft.
+raised from donations. We hoped for 80,000 to 100,000 KGS (915 to 1,144 USD).
+собрано пожертвований. Мы надеялись собрать от 80,000 до 100,000 сомов (от 915 до 1,144 USD).
+an Spenden gesammelt. Wir hatten auf 80,000 bis 100,000 KGS (915 bis 1,144 USD) gehofft.
 
 kids celebrated
 детей на празднике
@@ -97,17 +97,17 @@ We spent
 Мы потратили
 Wir haben ausgegeben
 
-Our team donated too, and we also paid for some extra things that we couldn't track lol, so they are not counted here
-Наша команда тоже внесла свою часть, а ещё мы оплатили кое-что сверху, но не смогли всё записать, лол, поэтому здесь этого нет
-Unser Team hat auch gespendet und noch ein paar Extras bezahlt, die wir nicht alle notiert haben lol, deshalb fehlen sie hier
++ small extras from our team outside the donations, we couldn't track them all lol
++ мелкие расходы нашей команды сверх пожертвований, всё записать не смогли, лол
++ kleine Extras von unserem Team außerhalb der Spenden, wir haben nicht alles notiert lol
 
-Kids 70,856.14 KGS (54%)
-Дети 70,856.14 сома (54%)
-Kinder 70,856.14 KGS (54%)
+Kids 70,856.14 KGS, 811 USD (54%)
+Дети 70,856.14 сома, 811 USD (54%)
+Kinder 70,856.14 KGS, 811 USD (54%)
 
-Families 59,588.14 KGS (46%)
-Семьи 59,588.14 сома (46%)
-Familien 59,588.14 KGS (46%)
+Families 59,588.14 KGS, 682 USD (46%)
+Семьи 59,588.14 сома, 682 USD (46%)
+Familien 59,588.14 KGS, 682 USD (46%)
 
 What
 Что
@@ -121,17 +121,17 @@ Envelopes for the kids' families
 Конверты для семей детей
 Umschläge für die Familien der Kinder
 
-25 envelopes, 1,000 in each
-25 конвертов, по 1,000 в каждом
-25 Umschläge mit je 1,000
+25 envelopes, 1,000 KGS (11 USD) in each
+25 конвертов, по 1,000 сомов (11 USD) в каждом
+25 Umschläge mit je 1,000 KGS (11 USD)
 
 25 gift bags
 25 пакетов с подарками
 25 Geschenktüten
 
-about 934 for each kid, before sweets
-около 934 на каждого ребёнка, без сладостей
-etwa 934 pro Kind, ohne Süßigkeiten
+about 934 KGS (11 USD) for each kid, before sweets
+около 934 сомов (11 USD) на каждого ребёнка, без сладостей
+etwa 934 KGS (11 USD) pro Kind, ohne Süßigkeiten
 
 Sweets and small things for the event
 Сладости и мелочи для праздника
@@ -149,9 +149,9 @@ Food for 16 families
 Продукты для 16 семей
 Lebensmittel für 16 Familien
 
-about 3,537 for each family
-около 3,537 на каждую семью
-etwa 3,537 pro Familie
+about 3,537 KGS (40 USD) for each family
+около 3,537 сомов (40 USD) на каждую семью
+etwa 3,537 KGS (40 USD) pro Familie
 
 Dec&nbsp;19 and&nbsp;20
 19 и&nbsp;20&nbsp;дек.
@@ -205,9 +205,9 @@ Sweets
 Сладости
 Süßigkeiten
 
-1,000 KGS in an envelope, given to the parents
-1,000 сомов в конверте, отдали родителям
-1,000 KGS in einem Umschlag, an die Eltern übergeben
+1,000 KGS (11 USD) in an envelope, given to the parents
+1,000 сомов (11 USD) в конверте, отдали родителям
+1,000 KGS (11 USD) in einem Umschlag, an die Eltern übergeben
 
 What the families got
 Что получили семьи
@@ -257,9 +257,9 @@ How we raised it
 Как мы собрали деньги
 Wie wir das Geld gesammelt haben
 
-We raised <strong>130,444.28 KGS</strong> from December 3 to 25.
-Мы собрали <strong>130,444.28 сома</strong> с 3 по 25 декабря.
-Wir haben vom 3. bis 25. Dezember <strong>130,444.28 KGS</strong> gesammelt.
+We raised <strong>130,444.28 KGS (1,492 USD)</strong> from December 3 to 25.
+Мы собрали <strong>130,444.28 сома (1,492 USD)</strong> с 3 по 25 декабря.
+Wir haben vom 3. bis 25. Dezember <strong>130,444.28 KGS (1,492 USD)</strong> gesammelt.
 
 Who gave
 Кто помог
@@ -305,9 +305,9 @@ Petrol for the deliveries, donated by our own team
 Бензин для доставки, пожертвование нашей команды
 Benzin für die Fahrten, gespendet von unserem Team
 
-4,074 KGS was paid from the same card, so we take it out of this total. Nobody else's donation was used for petrol
-4,074 сома оплатили с той же карты, поэтому мы вычитаем их из суммы. Чужие пожертвования на бензин не тратили
-4,074 KGS wurden von derselben Karte bezahlt, deshalb ziehen wir sie hier ab. Für Benzin wurde keine andere Spende benutzt
+4,074 KGS (47 USD) was paid from the same card, so we take it out of this total. Nobody else's donation was used for petrol
+4,074 сома (47 USD) оплатили с той же карты, поэтому мы вычитаем их из суммы. Чужие пожертвования на бензин не тратили
+4,074 KGS (47 USD) wurden von derselben Karte bezahlt, deshalb ziehen wir sie hier ab. Für Benzin wurde keine andere Spende benutzt
 
 What we planned and what we did
 Что планировали и что сделали
@@ -321,9 +321,9 @@ We did
 Сделали
 Gemacht
 
-Raise 80,000 to 100,000 KGS
-Собрать от 80,000 до 100,000 сомов
-80,000 bis 100,000 KGS sammeln
+Raise 80,000 to 100,000 KGS (915 to 1,144 USD)
+Собрать от 80,000 до 100,000 сомов (от 915 до 1,144 USD)
+80,000 bis 100,000 KGS (915 bis 1,144 USD) sammeln
 
 A 2 hour celebration on campus
 Праздник на 2 часа в кампусе
@@ -333,17 +333,17 @@ December 25, 14:00 to 16:00 in the Dining Hall
 25 декабря, с 14:00 до 16:00 в столовой
 25. Dezember, 14:00 bis 16:00 Uhr in der Mensa
 
-A gift of around 1,000 KGS for each of 25 kids
-Подарок примерно на 1,000 сомов каждому из 25 детей
-Ein Geschenk für etwa 1,000 KGS für jedes der 25 Kinder
+A gift of around 1,000 KGS (11 USD) for each of 25 kids
+Подарок примерно на 1,000 сомов (11 USD) каждому из 25 детей
+Ein Geschenk für etwa 1,000 KGS (11 USD) für jedes der 25 Kinder
 
 Everything else to the kids and their families as money
 Всё остальное детям и их семьям деньгами
 Alles andere als Geld an die Kinder und ihre Familien
 
-25 envelopes of 1,000 KGS. We also helped 17 more families: food for 16 and medicine for 1
-25 конвертов по 1,000 сомов. Ещё мы помогли 17 семьям: 16 продуктами и 1 лекарствами
-25 Umschläge mit je 1,000 KGS. Außerdem haben wir 17 weiteren Familien geholfen: 16 mit Lebensmitteln und 1 mit Medikamenten
+25 envelopes of 1,000 KGS (11 USD). We also helped 17 more families: food for 16 and medicine for 1
+25 конвертов по 1,000 сомов (11 USD). Ещё мы помогли 17 семьям: 16 продуктами и 1 лекарствами
+25 Umschläge mit je 1,000 KGS (11 USD). Außerdem haben wir 17 weiteren Familien geholfen: 16 mit Lebensmitteln und 1 mit Medikamenten
 
 A full report within a week
 Полный отчёт в течение недели
@@ -361,13 +361,13 @@ Wer das möglich gemacht hat
 Всё начала <strong>Аружан</strong>. Идея, большая часть работы и душа этого дела её. Ещё она была нашей Снегурочкой.
 <strong>Aruzhan</strong> hat damit angefangen. Die Idee, der größte Teil der Arbeit und das Herz von allem kommen von ihr. Sie war auch unsere Snegurotschka.
 
-Our team: <strong>Arisbek</strong> (Ded Moroz), <strong>Aynazik</strong> (host), <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil</strong>, <strong>Aidai</strong>, <strong>Yosimin</strong>, <strong>Kaken eje</strong> and her team (their own gifts for everyone), <strong>Manu</strong> and more and more people that my Claude setup wasn't familiar with lol. Sorry for not adding You!
-Наша команда: <strong>Арисбек</strong> (Дед Мороз), <strong>Айназик</strong> (ведущая), <strong>Гамзат</strong>, <strong>Жанбол</strong>, <strong>Арсен</strong>, <strong>Даниил</strong>, <strong>Айдай</strong>, <strong>Йосимин</strong>, <strong>Какен эже</strong> и её команда (их собственные подарки для всех), <strong>Ману</strong> и ещё много людей, которых мой Claude не знал, лол. Простите, если не добавили Вас!
-Unser Team: <strong>Arisbek</strong> (Väterchen Frost), <strong>Aynazik</strong> (Moderation), <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil</strong>, <strong>Aidai</strong>, <strong>Yosimin</strong>, <strong>Kaken eje</strong> und ihr Team (eigene Geschenke für alle), <strong>Manu</strong> und noch viele mehr, die mein Claude nicht kannte lol. Entschuldigung, falls Du hier fehlst!
+Our team: <strong>Arisbek</strong> (Ded Moroz), <strong>Aynazik</strong> (host), <strong>Daniel</strong>, <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil</strong>, <strong>Aidai</strong>, <strong>Yosimin</strong>, <strong>Kaken eje</strong> and her team (their own gifts for everyone), <strong>Manu</strong> and more and more people that my Claude setup wasn't familiar with lol. Sorry for not adding You!
+Наша команда: <strong>Арисбек</strong> (Дед Мороз), <strong>Айназик</strong> (ведущая), <strong>Даниэль</strong>, <strong>Гамзат</strong>, <strong>Жанбол</strong>, <strong>Арсен</strong>, <strong>Даниил</strong>, <strong>Айдай</strong>, <strong>Йосимин</strong>, <strong>Какен эже</strong> и её команда (их собственные подарки для всех), <strong>Ману</strong> и ещё много людей, которых мой Claude не знал, лол. Простите, если не добавили Вас!
+Unser Team: <strong>Arisbek</strong> (Väterchen Frost), <strong>Aynazik</strong> (Moderation), <strong>Daniel</strong>, <strong>Gamzat</strong>, <strong>Zhanbol</strong>, <strong>Arsen</strong>, <strong>Daniil</strong>, <strong>Aidai</strong>, <strong>Yosimin</strong>, <strong>Kaken eje</strong> und ihr Team (eigene Geschenke für alle), <strong>Manu</strong> und noch viele mehr, die mein Claude nicht kannte lol. Entschuldigung, falls Du hier fehlst!
 
-Donations and payments are counted from the bank statement of the collection card, December 3 to 25, 2026, plus 11,576.76 KGS that students added outside the card. We do not publish the names of private donors, kids or families. Questions:
-Пожертвования и платежи посчитаны по банковской выписке карты сбора с 3 по 25 декабря 2026 года, плюс 11,576.76 сома, которые студенты добавили не через карту. Мы не публикуем имена частных жертвователей, детей и семей. Вопросы:
-Spenden und Zahlungen stammen aus dem Kontoauszug der Sammelkarte vom 3. bis 25. Dezember 2026, dazu 11,576.76 KGS, die Studierende nicht über die Karte gegeben haben. Namen von privaten Spendern, Kindern und Familien veröffentlichen wir nicht. Fragen:
+Donations and payments are counted from the bank statement of the collection card, December 3 to 25, 2026, plus 11,576.76 KGS (132 USD) that students added outside the card. We do not publish the names of private donors, kids or families. Questions:
+Пожертвования и платежи посчитаны по банковской выписке карты сбора с 3 по 25 декабря 2026 года, плюс 11,576.76 сома (132 USD), которые студенты добавили не через карту. Мы не публикуем имена частных жертвователей, детей и семей. Вопросы:
+Spenden und Zahlungen stammen aus dem Kontoauszug der Sammelkarte vom 3. bis 25. Dezember 2026, dazu 11,576.76 KGS (132 USD), die Studierende nicht über die Karte gegeben haben. Namen von privaten Spendern, Kindern und Familien veröffentlichen wir nicht. Fragen:
 
 WhatsApp
 WhatsApp
@@ -761,9 +761,9 @@ Wie es lief
 <strong>20 декабря.</strong> Мы купили продукты ещё на 11 пакетов и много муки и поехали по домам в Нарыне, в Алыше и в селе в 40 или 45 км от города.
 <strong>20. Dezember.</strong> Wir haben Lebensmittel für 11 weitere Tüten und viel zusätzliches Mehl gekauft und sind zu Familien in Naryn, in Alysch und in einem Dorf 40 bis 45 km entfernt gefahren.
 
-<strong>December 21 to 23.</strong> We handed over the last food bags. On December 22 we sent 3,000 KGS to 1 family for medicine.
-<strong>С 21 по 23 декабря.</strong> Мы передали последние пакеты. 22 декабря мы отправили 1 семье 3,000 сомов на лекарства.
-<strong>21. bis 23. Dezember.</strong> Wir haben die letzten Tüten übergeben. Am 22. Dezember haben wir 1 Familie 3,000 KGS für Medikamente geschickt.
+<strong>December 21 to 23.</strong> We handed over the last food bags. On December 22 we sent 3,000 KGS (34 USD) to 1 family for medicine.
+<strong>С 21 по 23 декабря.</strong> Мы передали последние пакеты. 22 декабря мы отправили 1 семье 3,000 сомов (34 USD) на лекарства.
+<strong>21. bis 23. Dezember.</strong> Wir haben die letzten Tüten übergeben. Am 22. Dezember haben wir 1 Familie 3,000 KGS (34 USD) für Medikamente geschickt.
 
 What each family got
 Что получила каждая семья
@@ -849,9 +849,9 @@ Total for the families
 Всего на семьи
 Insgesamt für die Familien
 
-Petrol for the deliveries (4,074 KGS) was donated by our own team. Nobody else's donation was used for it.
-Бензин для доставки (4,074 сома) оплатила наша команда как своё пожертвование. Чужие пожертвования на это не тратили.
-Das Benzin für die Fahrten (4,074 KGS) hat unser eigenes Team gespendet. Dafür wurde keine andere Spende benutzt.
+Petrol for the deliveries (4,074 KGS, 47 USD) was donated by our own team. Nobody else's donation was used for it.
+Бензин для доставки (4,074 сома, 47 USD) оплатила наша команда как своё пожертвование. Чужие пожертвования на это не тратили.
+Das Benzin für die Fahrten (4,074 KGS, 47 USD) hat unser eigenes Team gespendet. Dafür wurde keine andere Spende benutzt.
 
 How we got ready
 Как мы готовились
@@ -924,6 +924,34 @@ Lebensmittel für die Tüten
 Three full carts
 Три полные тележки
 Drei volle Einkaufswagen
+
+USD amounts are rounded. 1 USD = 87.41 KGS, the rate we got on December 17, 2026.
+Суммы в USD округлены. 1 USD = 87.41 сома, по этому курсу мы получили деньги 17 декабря 2026 года.
+Die Beträge in USD sind gerundet. 1 USD = 87.41 KGS, das war unser Kurs am 17. Dezember 2026.
+
+about 1,492 USD
+около 1,492 USD
+etwa 1,492 USD
+
+<strong>130,444.28 KGS (1,492 USD)</strong>
+<strong>130,444.28 сома (1,492 USD)</strong>
+<strong>130,444.28 KGS (1,492 USD)</strong>
+
+Thank You, UCA!
+Спасибо, УЦА!
+Danke, UCA!
+
+Without the whole UCA staff this day would not have been so amazing. Thank You to <strong>the kitchen</strong>, <strong>operations</strong> and administration, <strong>the registrar</strong>, Student Affairs, the School of Arts and Sciences, security, the drivers, IT and everyone else who helped us.
+Без сотрудников УЦА этот день не был бы таким чудесным. Спасибо <strong>кухне</strong>, <strong>операционному отделу</strong> и администрации, <strong>офису регистратора</strong>, отделу по работе со студентами, Школе искусств и наук, охране, водителям, отделу IT и всем, кто нам помогал.
+Ohne alle Mitarbeitenden der UCA wäre dieser Tag nicht so wunderbar geworden. Danke an <strong>die Küche</strong>, <strong>den Betrieb</strong> und die Verwaltung, <strong>das Registrar-Büro</strong>, Student Affairs, die School of Arts and Sciences, den Sicherheitsdienst, die Fahrer, die IT und alle anderen, die uns geholfen haben.
+
+The pizza and drinks, the hall, the buses, the tables and plates, the sound: all of this was UCA.
+Пицца и напитки, зал, автобусы, столы и посуда, звук: всё это УЦА.
+Pizza und Getränke, der Saal, die Busse, Tische und Geschirr, der Ton: All das kam von der UCA.
+
+<strong>UCA staff</strong>: the kitchen, operations, the registrar, security, the drivers and IT. Thank You!
+<strong>Сотрудники УЦА</strong>: кухня, операционный отдел, офис регистратора, охрана, водители и IT. Спасибо!
+<strong>Mitarbeitende der UCA</strong>: Küche, Betrieb, Registrar-Büro, Sicherheitsdienst, Fahrer und IT. Danke!
 """
 BLOCKS = [b.split("\n") for b in TEXT.strip().split("\n\n")]
 for b in BLOCKS:
@@ -938,7 +966,7 @@ RULES = {  # short texts that differ only in their numbers
            (r"KGS", "KGS"), (r"(<strong>)([\d,.]+) KGS(</strong>)", r"\1\2 KGS\3"),
            (r"The New Year celebration for the kids at UCA, photo (\d+)", r"Das Neujahrsfest für die Kinder an der UCA, Foto \1"), (r"New Year help for the families, photo (\d+)", r"Neujahrshilfe für die Familien, Foto \1"),
            (r"Getting ready for the celebration, photo (\d+)", r"Vorbereitung auf das Fest, Foto \1"), (r"Food shopping for the families, photo (\d+)", r"Einkauf für die Familien, Foto \1")]}
-ANY = r'((?:<a [^>]*>)?AGENTS\.inc(?:</a>)?(?: \(\d+ USD\))?|\d+ USD \+ \d+ USD)'  # the same in every language
+ANY = r'((?:<a [^>]*>)?AGENTS\.inc(?:</a>)?(?: \(\d+ USD\))?|\d+ USD \+ \d+ USD|−?[\d,]+ USD)'  # the same in every language
 missing = set()
 
 def number(m, lang):
