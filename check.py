@@ -49,7 +49,7 @@ for f in ("index.html", "kids.html", "families.html"):  # every USD amount next 
         for block in re.findall(rf'<table id="{tab}">.*?</table>', t, re.S):
             assert not re.search(r'<td class="n">[^<]*[1-9][^<]*</td>', block), f"{f} {tab}: an amount with no USD"
 assert seen > 60, seen
-assert all(x in page for x in ("<strong>Daniel</strong>", "<strong>Daniil</strong>", "Thank You, UCA!"))
+assert all(x in page for x in ("<strong>Daniel</strong>", "<strong>Shokhrukh</strong>", "<strong>Daniil</strong>", "Thank You, UCA!"))
 def cells(f):  # every number in every table, written the English way
     out = []
     for x in re.findall(r'<td class="n">(.*?)</td>', (here / f).read_text(), re.S):
