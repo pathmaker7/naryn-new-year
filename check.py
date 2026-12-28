@@ -65,6 +65,10 @@ for p, q in (("index", ""), ("kids", "kids-"), ("families", "families-")):
         assert not left, f"English left in {q}{lang}.html: {left}"
         assert cells(f"{p}.html") == cells(f"{q}{lang}.html"), f"numbers differ in {q}{lang}.html"
         assert not re.search("[\u2013\u2014]", t) and t.count("<img") == (here / f"{p}.html").read_text().count("<img"), f"dash or missing photo in {q}{lang}.html"
+for f in ("index.html", "ru.html", "de.html"):  # the total and the goal are two facts: two lines, and the USD bracket never breaks
+    lines = re.findall(r"<p[ >].*?</p>", re.search(r'<div class="raised">.*?</div>', (here / f).read_text(), re.S).group(0), re.S)
+    assert len(lines) == 4 and re.search(r'<p class="goal">[^<]*<span>\([^<]*USD\)</span></p>', lines[3]), f"the goal needs its own line in {f}"
+assert ".goal span{white-space:nowrap}" in (here / "style.css").read_text(), "the USD bracket can break"
 faces = re.search(r'^FACES = "([^"]*)"', (here / "photos.py").read_text(), re.M).group(1)
 assert faces and set(faces) <= set("😊😄😃🥰😇🤗🌞🌻🌸🌟"), f"only kind emojis go on people, never animals: {faces}"
 print("ok: tables add up, the same in 3 languages, no card details")
