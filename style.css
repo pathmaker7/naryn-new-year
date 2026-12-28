@@ -173,3 +173,14 @@ td.n small{display:block;font-size:.875rem;font-weight:400;line-height:1.4;color
 .thanks{padding:32px;border-radius:4px;background:var(--sky);color:#fff}
 .rink .thanks h3{color:var(--shirt);font-size:2.8rem}
 .rink .thanks p{max-width:84ch}
+.totals .goal{max-width:none;font-size:.9375rem;color:#3d5a70}
+.goal span{white-space:nowrap}
+@media (max-width:600px){.totals dt{font-size:.9375rem}}
+@media (max-width:359px){
+  .totals dl{grid-template-columns:1fr;gap:12px}
+  .hero{grid-template-columns:minmax(0,1fr)}
+  table{font-size:.875rem}
+  th,td{padding-right:6px;overflow-wrap:anywhere}
+  td{white-space:normal}
+  td.n{white-space:nowrap}
+}

@@ -41,9 +41,17 @@ Thank You to everyone who made it happen, and a huge Thank You to the whole UCA 
 Спасибо всем, благодаря кому это получилось, и огромное спасибо всем сотрудникам УЦА!
 Danke an alle, die das möglich gemacht haben, und ein riesiges Dankeschön an alle Mitarbeitenden der UCA!
 
-raised from donations. We hoped for 80,000 to 100,000 KGS (915 to 1,144 USD).
-собрано пожертвований. Мы надеялись собрать от 80,000 до 100,000 сомов (от 915 до 1,144 USD).
-an Spenden gesammelt. Wir hatten auf 80,000 bis 100,000 KGS (915 bis 1,144 USD) gehofft.
+raised from donations
+собрано пожертвований
+an Spenden gesammelt
+
+We hoped for 80,000 to 100,000 KGS
+Мы надеялись собрать от 80,000 до 100,000 сомов
+Wir hatten auf 80,000 bis 100,000 KGS gehofft
+
+(915 to 1,144 USD)
+(от 915 до 1,144 USD)
+(915 bis 1,144 USD)
 
 kids celebrated
 детей на празднике
