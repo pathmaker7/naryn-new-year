@@ -50,6 +50,8 @@ for f in ("index.html", "kids.html", "families.html"):  # every USD amount next 
             assert not re.search(r'<td class="n">[^<]*[1-9][^<]*</td>', block), f"{f} {tab}: an amount with no USD"
 assert seen > 60, seen
 assert all(x in page for x in ("<strong>Daniel</strong>", "<strong>Shokhrukh</strong>", "<strong>Daniil</strong>", "Thank You, UCA!"))
+for f in ("index", "kids", "ru", "kids-ru", "de", "kids-de"):  # APA asked for this credit on 2026-12-29
+    assert "(APA)" in (here / f"{f}.html").read_text(), f"no APA credit in {f}.html"
 def cells(f):  # every number in every table, written the English way
     out = []
     for x in re.findall(r'<td class="n">(.*?)</td>', (here / f).read_text(), re.S):

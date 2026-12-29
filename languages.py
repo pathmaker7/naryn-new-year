@@ -953,13 +953,17 @@ Without the whole UCA staff this day would not have been so amazing. Thank You t
 Без сотрудников УЦА этот день не был бы таким чудесным. Спасибо <strong>кухне</strong>, <strong>операционному отделу</strong> и администрации, <strong>офису регистратора</strong>, отделу по работе со студентами, Школе искусств и наук, охране, водителям, отделу IT и всем, кто нам помогал.
 Ohne alle Mitarbeitenden der UCA wäre dieser Tag nicht so wunderbar geworden. Danke an <strong>die Küche</strong>, <strong>den Betrieb</strong> und die Verwaltung, <strong>das Registrar-Büro</strong>, Student Affairs, die School of Arts and Sciences, den Sicherheitsdienst, die Fahrer, die IT und alle anderen, die uns geholfen haben.
 
+A special Thank You to the <strong>Advancement and Public Affairs (APA) Department</strong> and its Naryn campus representative. They connect UCA students with the local community and helped make this initiative possible.
+Отдельное спасибо <strong>отделу развития и связей с общественностью (APA)</strong> и его представителю в кампусе в Нарыне. Отдел связывает студентов УЦА с местными жителями и помог этой инициативе состояться.
+Ein besonderer Dank geht an die <strong>Abteilung für Förderung und Öffentlichkeitsarbeit (APA)</strong> und ihre Vertretung auf dem Campus in Naryn. Sie verbindet die Studierenden der UCA mit den Menschen vor Ort und hat diese Initiative mit möglich gemacht.
+
 The pizza and drinks, the hall, the buses, the tables and plates, the sound: all of this was UCA.
 Пицца и напитки, зал, автобусы, столы и посуда, звук: всё это УЦА.
 Pizza und Getränke, der Saal, die Busse, Tische und Geschirr, der Ton: All das kam von der UCA.
 
-<strong>UCA staff</strong>: the kitchen, operations, the registrar, security, the drivers and IT. Thank You!
-<strong>Сотрудники УЦА</strong>: кухня, операционный отдел, офис регистратора, охрана, водители и IT. Спасибо!
-<strong>Mitarbeitende der UCA</strong>: Küche, Betrieb, Registrar-Büro, Sicherheitsdienst, Fahrer und IT. Danke!
+<strong>UCA staff</strong>: the kitchen, operations, the registrar, Advancement and Public Affairs (APA), security, the drivers and IT. Thank You!
+<strong>Сотрудники УЦА</strong>: кухня, операционный отдел, офис регистратора, отдел развития и связей с общественностью (APA), охрана, водители и IT. Спасибо!
+<strong>Mitarbeitende der UCA</strong>: Küche, Betrieb, Registrar-Büro, Förderung und Öffentlichkeitsarbeit (APA), Sicherheitsdienst, Fahrer und IT. Danke!
 """
 BLOCKS = [b.split("\n") for b in TEXT.strip().split("\n\n")]
 for b in BLOCKS:
